@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+    --font-courier-prime: "Courier Prime", monospace, sans-serif;
+    --font-roboto-condensed: "Roboto Condensed", sans-serif;
+    --color-brand-navy: #253646;
+    --color-brand-burgundy: #702E3F;
+    --color-brand-topbar: #7a1215;
+    --color-brand-carousel: #efefef;
+}

@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Peaky Blinders | Official Merchandise</title>
+</head>
+
+<body class="font-courier-prime bg-white text-black antialiased selection:bg-brand-navy selection:text-white">
+
+    <div class="bg-brand-topbar text-white text-[11px] sm:text-xs font-roboto-condensed tracking-wider uppercase text-center py-2 px-4 flex items-center justify-center gap-1.5">
+        <i class="fa-solid fa-bullhorn text-[11px] text-white"></i>
+        <span>10% off with code <strong class="font-bold">TAKE10</strong>. Limited time. <span class="italic lowercase">Excludes sale items.</span></span>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-black text-white w-full border-b border-neutral-800">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-[60px] md:h-[68px] flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+                <button id="mobile-menu-btn" class="xl:hidden text-white text-xl p-2 focus:outline-none" aria-label="Toggle Navigation">
+                    <i id="menu-icon" class="fa-solid fa-bars"></i>
+                </button>
+                <a href="#" class="block w-[145px] sm:w-[165px] md:w-[185px] shrink-0">
+                    <img src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
+                        alt="Peaky Blinders Official Merchandise" class="w-full h-auto">
+                </a>
+            </div>
+
+            <nav class="hidden xl:flex items-center gap-6 2xl:gap-8 font-roboto-condensed uppercase tracking-wider text-[13px] font-medium text-white whitespace-nowrap">
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">Men</a>
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">Women</a>
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">T-Shirts</a>
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">Sweatshirts &amp; Hoodies</a>
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">Oversized</a>
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">Accessories</a>
+                <a href="men.htm" class="hover:text-neutral-300 transition-colors">Gift Guide</a>
+            </nav>
+
+            <div class="flex items-center gap-4 sm:gap-6 shrink-0">
+                <div class="cursor-pointer text-base sm:text-lg font-light text-white hover:text-neutral-300 transition-colors">
+                    <span>£</span>
+                </div>
+                <a href="search.htm" class="text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="favorites.htm" id="fav-link" class="relative text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Favourites">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="fav-count" class="hidden absolute -top-1.5 -right-2 bg-brand-topbar text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center font-sans">0</span>
+                </a>
+                <a href="basket.htm" id="bag-link" class="relative text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="bag-count" class="hidden absolute -top-1.5 -right-2 bg-brand-topbar text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center font-sans">0</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden xl:hidden bg-neutral-950 border-t border-neutral-800 px-6 py-6 transition-all duration-300">
+            <div class="flex flex-col gap-3 font-roboto-condensed uppercase tracking-wider text-sm">
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Men</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Women</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">T-Shirts</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Sweatshirts &amp; Hoodies</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Oversized</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Accessories</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Gift Guide</a>
+                <a href="favorites.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Favourites</a>
+                <div class="pt-3 flex items-center gap-2 text-neutral-400 text-xs">
+                    <span>Currency: £ (GBP)</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative text-white min-h-[500px] sm:min-h-[580px] lg:h-[660px] flex items-center justify-center bg-cover bg-center bg-no-repeat"
+            style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.5) 100%), url('https://images.podos.io/u3tmk3hhtnqcdgz8g0ckjju50cmwglv71gigigetpxs44vbo.png.webp?w=1920&h=768&v=2');">
+            <div class="w-full max-w-4xl mx-auto px-6 py-12 text-center">
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-4 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+                    Peaky Blinders Apparel
+                </h1>
+                <p class="text-sm sm:text-base md:text-lg text-neutral-100 mb-8 max-w-2xl mx-auto leading-relaxed drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+                    Welcome to the Garrison Tailors, apparel inspired by the world of Peaky Blinders.
+                </p>
+                <div class="flex flex-wrap justify-center gap-5">
+                    <a href="#t-shirts" class="bg-white hover:bg-neutral-100 text-black font-bold uppercase tracking-wider text-xs sm:text-sm px-10 py-3 transition shadow-lg">
+                        T-Shirts
+                    </a>
+                    <a href="#bestsellers" class="bg-white hover:bg-neutral-100 text-black font-bold uppercase tracking-wider text-xs sm:text-sm px-10 py-3 transition shadow-lg">
+                        Sweatshirts
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-black text-white text-xs sm:text-sm tracking-wider uppercase text-center py-3.5 px-4 flex items-center justify-center gap-2 border-b border-neutral-900">
+            <i class="fa-solid fa-bullhorn text-xs text-white"></i>
+            <p class="font-bold">Free UK Shipping over £50 | Global Shipping Available</p>
+        </section>
+
+        <section id="categories" class="py-8 md:py-12 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
+                <a href="#t-shirts" class="group relative overflow-hidden bg-neutral-100 aspect-[4/5] block">
+                    <img src="https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.png?w=600&h=auto"
+                        alt="T-shirts" class="w-full h-full object-cover">
+                    <span class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-brand-burgundy text-white px-5 py-1 text-xs uppercase font-bold tracking-wider whitespace-nowrap shadow-md group-hover:bg-black transition-colors">
+                        T-Shirts
+                    </span>
+                </a>
+
+                <a href="#bestsellers" class="group relative overflow-hidden bg-neutral-100 aspect-[4/5] block">
+                    <img src="https://images.podos.io/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv.png.png?w=600&h=auto"
+                        alt="Sweatshirts" class="w-full h-full object-cover">
+                    <span class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-brand-burgundy text-white px-5 py-1 text-xs uppercase font-bold tracking-wider whitespace-nowrap shadow-md group-hover:bg-black transition-colors">
+                        Sweatshirts
+                    </span>
+                </a>
+
+                <a href="#accessories" class="group relative overflow-hidden bg-neutral-100 aspect-[4/5] block">
+                    <img src="https://images.podos.io/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa.png.png?w=600&h=auto"
+                        alt="Accessories" class="w-full h-full object-cover">
+                    <span class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-brand-burgundy text-white px-5 py-1 text-xs uppercase font-bold tracking-wider whitespace-nowrap shadow-md group-hover:bg-black transition-colors">
+                        Accessories
+                    </span>
+                </a>
+
+                <a href="#gift-guide" class="group relative overflow-hidden bg-neutral-100 aspect-[4/5] block">
+                    <img src="https://images.podos.io/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69.png.png?w=600&h=auto"
+                        alt="Gift Guide" class="w-full h-full object-cover">
+                    <span class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-brand-burgundy text-white px-5 py-1 text-xs uppercase font-bold tracking-wider whitespace-nowrap shadow-md group-hover:bg-black transition-colors">
+                        Gift Guide
+                    </span>
+                </a>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="#gift-guide" class="inline-block bg-brand-navy hover:bg-black text-white font-bold px-8 py-3 text-xs sm:text-sm uppercase tracking-wider transition-colors shadow">
+                    Shop Gift Guide
+                </a>
+            </div>
+        </section>
+
+        <section id="bestsellers" class="py-8 md:py-12 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=peaky-blinders-christmas-jumper&colour=Black" class="block w-full h-full">
+                            <img src="https://images.podos.io/bgt5jirhlxiivltvpjj7rvv9gaucvttduis4b3rfj7tqp6ar.jpeg.jpg?w=600&h=auto"
+                                alt="Peaky Blinders Christmas Jumper" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="peaky-blinders-christmas-jumper" data-fav-name="Peaky Blinders Christmas Jumper" data-fav-color="Black" data-fav-price="40" data-fav-image="https://images.podos.io/bgt5jirhlxiivltvpjj7rvv9gaucvttduis4b3rfj7tqp6ar.jpeg.jpg?w=600&h=auto" aria-label="Save Peaky Blinders Christmas Jumper to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=peaky-blinders-christmas-jumper&colour=Black" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            Peaky Blinders Christmas Jumper
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=peaky-blinders-merch-hoodie&colour=Black" class="block w-full h-full">
+                            <img src="https://images.podos.io/qckxx5vr2xozldsilceocn16p5zyf9yr2dsejfpvc2tv7o61.jpeg.jpg?w=600&h=auto"
+                                alt="No F**king Fighting Hoodie" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="peaky-blinders-merch-hoodie" data-fav-name="No F**king Fighting Hoodie" data-fav-color="Black" data-fav-price="47" data-fav-image="https://images.podos.io/qckxx5vr2xozldsilceocn16p5zyf9yr2dsejfpvc2tv7o61.jpeg.jpg?w=600&h=auto" aria-label="Save No F**king Fighting Hoodie to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=peaky-blinders-merch-hoodie&colour=Black" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            No F**king Fighting Hoodie
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=peaky-blinders-winter-jumper&colour=Black" class="block w-full h-full">
+                            <img src="https://images.podos.io/mdg8mfvgdop2rn1to0zszlcgj8cqugfngzqxlkjx6jihsv6h.jpeg.jpg?w=600&h=auto"
+                                alt="Peaky Blinders Winter Jumper" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="peaky-blinders-winter-jumper" data-fav-name="Peaky Blinders Winter Jumper" data-fav-color="Black" data-fav-price="40" data-fav-image="https://images.podos.io/mdg8mfvgdop2rn1to0zszlcgj8cqugfngzqxlkjx6jihsv6h.jpeg.jpg?w=600&h=auto" aria-label="Save Peaky Blinders Winter Jumper to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=peaky-blinders-winter-jumper&colour=Black" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            Peaky Blinders Winter Jumper
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=peaky-blinders-silhouette-t-shirt&colour=White" class="block w-full h-full">
+                            <img src="https://images.podos.io/zxhwxucrjzlh0ttcjlsaitgfzdaqxv4zkwfgbnzselvh96zb.jpeg.jpg?w=600&h=auto"
+                                alt="Small Heath T-Shirt" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="peaky-blinders-silhouette-t-shirt" data-fav-name="Small Heath T-Shirt" data-fav-color="White" data-fav-price="22" data-fav-image="https://images.podos.io/zxhwxucrjzlh0ttcjlsaitgfzdaqxv4zkwfgbnzselvh96zb.jpeg.jpg?w=600&h=auto" aria-label="Save Small Heath T-Shirt to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=peaky-blinders-silhouette-t-shirt&colour=White" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            Small Heath T-Shirt
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=peaky-blinders-final-notes-hoodie&colour=Black" class="block w-full h-full">
+                            <img src="https://images.podos.io/pb0g2simarultykhwfev0dth9nxslxmey9jamtnqep5efupb.jpeg.jpg?w=600&h=auto"
+                                alt="Final Notes Hoodie" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="peaky-blinders-final-notes-hoodie" data-fav-name="Final Notes Hoodie" data-fav-color="Black" data-fav-price="47" data-fav-image="https://images.podos.io/pb0g2simarultykhwfev0dth9nxslxmey9jamtnqep5efupb.jpeg.jpg?w=600&h=auto" aria-label="Save Final Notes Hoodie to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=peaky-blinders-final-notes-hoodie&colour=Black" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            Final Notes Hoodie
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=peaky-blinders-king-of-hearts-t-shirt&colour=White" class="block w-full h-full">
+                            <img src="https://images.podos.io/jg9ldcpn12xd3qz6j4wadyl9lsmfqewrdwm1bskthkbbbikw.jpeg.jpg?w=600&h=auto"
+                                alt="King of Hearts Limted Edition Backprint T-shirt" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="peaky-blinders-king-of-hearts-t-shirt" data-fav-name="King of Hearts Limted Edition Backprint T-shirt" data-fav-color="White" data-fav-price="30" data-fav-image="https://images.podos.io/jg9ldcpn12xd3qz6j4wadyl9lsmfqewrdwm1bskthkbbbikw.jpeg.jpg?w=600&h=auto" aria-label="Save King of Hearts Limted Edition Backprint T-shirt to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=peaky-blinders-king-of-hearts-t-shirt&colour=White" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            King of Hearts Limted Edition Backprint T-shirt
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=the-streets-belong-to-us-t-shirt&colour=Slate%20Grey" class="block w-full h-full">
+                            <img src="https://images.podos.io/jiyzvbbgzqvktzbrbnub4tl4cclx5rrhduhl2vhpon7bpk7k.jpeg.jpg?w=600&h=auto"
+                                alt="The Streets Belong to Us T-Shirt" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="the-streets-belong-to-us-t-shirt" data-fav-name="The Streets Belong to Us T-Shirt" data-fav-color="Slate Grey" data-fav-price="22" data-fav-image="https://images.podos.io/jiyzvbbgzqvktzbrbnub4tl4cclx5rrhduhl2vhpon7bpk7k.jpeg.jpg?w=600&h=auto" aria-label="Save The Streets Belong to Us T-Shirt to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=the-streets-belong-to-us-t-shirt&colour=Slate%20Grey" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            The Streets Belong to Us T-Shirt
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="group text-center">
+                    <div class="aspect-[4/5] relative overflow-hidden bg-neutral-100 mb-2.5">
+                        <a href="product.htm?id=the-garrison-tavern-oversized-t-shirt&colour=Black" class="block w-full h-full">
+                            <img src="https://images.podos.io/tqzw4jmoslxcoojyxt7z4bnnmgvfpheeksvg6ybzfcubisgs.png.png?w=600&h=auto"
+                                alt="The Garrison Tavern Oversized T-Shirt" class="w-full h-full object-cover">
+                        </a>
+                        <button type="button" data-fav-toggle data-fav-id="the-garrison-tavern-oversized-t-shirt" data-fav-name="The Garrison Tavern Oversized T-Shirt" data-fav-color="Black" data-fav-price="25" data-fav-image="https://images.podos.io/tqzw4jmoslxcoojyxt7z4bnnmgvfpheeksvg6ybzfcubisgs.png.png?w=600&h=auto" aria-label="Save The Garrison Tavern Oversized T-Shirt to favourites" aria-pressed="false" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                            <i class="fa-regular fa-heart text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="product.htm?id=the-garrison-tavern-oversized-t-shirt&colour=Black" class="block">
+                        <h3 class="text-xs sm:text-sm font-bold leading-tight group-hover:text-brand-burgundy transition-colors">
+                            The Garrison Tavern Oversized T-Shirt
+                        </h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="t-shirts" class="py-8 md:py-12 bg-white px-4 sm:px-6 lg:px-8">
+            <div class="max-w-[1440px] mx-auto">
+                <div class="relative">
+                    <div class="flex gap-3 sm:gap-4 lg:gap-5 overflow-x-auto pb-4 scrollbar-none items-start">
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=solomons-bakery-oversized-sweatshi&colour=Black" class="block w-full h-full">
+                                    <img src="https://images.podos.io/zepfzp0b5vjnt0swstq1remh2jjmqgakrcdm6z0fy4nyyzmb.png.png?w=500&h=auto"
+                                        alt="Solomons Bakery Oversized Sweatshirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="solomons-bakery-oversized-sweatshi" data-fav-name="Solomons Bakery Oversized Sweatshirt" data-fav-color="Black" data-fav-price="35" data-fav-image="https://images.podos.io/zepfzp0b5vjnt0swstq1remh2jjmqgakrcdm6z0fy4nyyzmb.png.png?w=500&h=auto" aria-label="Save Solomons Bakery Oversized Sweatshirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=solomons-bakery-oversized-sweatshi&colour=Black" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Solomons Bakery Oversized Sweatshirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£35</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=bleak-midwinter-oversized-jumper&colour=Oat" class="block w-full h-full">
+                                    <img src="https://images.podos.io/wkvlmb9foojnoubcjwuaajinmdprcjpfwovn64xk7m98o6j4.png.png?w=500&h=auto"
+                                        alt="Bleak Midwinter Oversized Sweatshirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="bleak-midwinter-oversized-jumper" data-fav-name="Bleak Midwinter Oversized Sweatshirt" data-fav-color="Oat" data-fav-price="40" data-fav-image="https://images.podos.io/wkvlmb9foojnoubcjwuaajinmdprcjpfwovn64xk7m98o6j4.png.png?w=500&h=auto" aria-label="Save Bleak Midwinter Oversized Sweatshirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=bleak-midwinter-oversized-jumper&colour=Oat" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Bleak Midwinter Oversized Sweatshirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£40</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=the-streets-belong-to-us-t-shirt&colour=Slate%20Grey" class="block w-full h-full">
+                                    <img src="https://images.podos.io/i5unjh4o58alfmw2f24mnvan4rd7qhjadmatg0cegkxxkeco.png.png?w=500&h=auto"
+                                        alt="The Streets Belong to Us T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="the-streets-belong-to-us-t-shirt" data-fav-name="The Streets Belong to Us T-Shirt" data-fav-color="Slate Grey" data-fav-price="22" data-fav-image="https://images.podos.io/i5unjh4o58alfmw2f24mnvan4rd7qhjadmatg0cegkxxkeco.png.png?w=500&h=auto" aria-label="Save The Streets Belong to Us T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=the-streets-belong-to-us-t-shirt&colour=Slate%20Grey" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    The Streets Belong to Us T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=peaky-blinders-women-t-shirt&colour=Rust" class="block w-full h-full">
+                                    <img src="https://images.podos.io/ozongj5kyb8a9fcp9iqljj3rynaesia6yjuj1qwzq6ooixey.png.png?w=500&h=auto"
+                                        alt="Take Over T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="peaky-blinders-women-t-shirt" data-fav-name="Take Over T-Shirt" data-fav-color="Rust" data-fav-price="22" data-fav-image="https://images.podos.io/ozongj5kyb8a9fcp9iqljj3rynaesia6yjuj1qwzq6ooixey.png.png?w=500&h=auto" aria-label="Save Take Over T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=peaky-blinders-women-t-shirt&colour=Rust" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Take Over T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=peaky-blinders-merch-hoodie&colour=Black" class="block w-full h-full">
+                                    <img src="https://images.podos.io/8pfozglc2knz4typqcpcpuuhvhrjmvqujoxrsfqr998al2dk.png.png?w=500&h=auto"
+                                        alt="No F**king Fighting Hoodie" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="peaky-blinders-merch-hoodie" data-fav-name="No F**king Fighting Hoodie" data-fav-color="Black" data-fav-price="47" data-fav-image="https://images.podos.io/8pfozglc2knz4typqcpcpuuhvhrjmvqujoxrsfqr998al2dk.png.png?w=500&h=auto" aria-label="Save No F**king Fighting Hoodie to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=peaky-blinders-merch-hoodie&colour=Black" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    No F**king Fighting Hoodie
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£47</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=peaky-blinders-by-order-hoodie&colour=Light%20Heather" class="block w-full h-full">
+                                    <img src="https://images.podos.io/lmxnzra6y9k5ktnjvsom4lpw3dtqac6xpgeon9sozbrb458b.png.png?w=500&h=auto"
+                                        alt="Peaky Blinders Bakerboy Hoodie" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="peaky-blinders-by-order-hoodie" data-fav-name="Peaky Blinders Bakerboy Hoodie" data-fav-color="Light Heather" data-fav-price="47" data-fav-image="https://images.podos.io/lmxnzra6y9k5ktnjvsom4lpw3dtqac6xpgeon9sozbrb458b.png.png?w=500&h=auto" aria-label="Save Peaky Blinders Bakerboy Hoodie to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=peaky-blinders-by-order-hoodie&colour=Light%20Heather" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Peaky Blinders Bakerboy Hoodie
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£47</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=king-of-hearts-t-shirt&colour=White" class="block w-full h-full">
+                                    <img src="https://images.podos.io/vi9bhgjc504fyjim02fov1ptveashrqheinrc9dxjkxhyu88.png.png?w=500&h=auto"
+                                        alt="King of Hearts T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="king-of-hearts-t-shirt" data-fav-name="King of Hearts T-Shirt" data-fav-color="White" data-fav-price="22" data-fav-image="https://images.podos.io/vi9bhgjc504fyjim02fov1ptveashrqheinrc9dxjkxhyu88.png.png?w=500&h=auto" aria-label="Save King of Hearts T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=king-of-hearts-t-shirt&colour=White" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    King of Hearts T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=bleak-midwinter-t-shirt&colour=White" class="block w-full h-full">
+                                    <img src="https://images.podos.io/n9djwckpvdrcoll0lgomsnvjlgumn7ytwyy425bqmpmupzsm.png.png?w=500&h=auto"
+                                        alt="Bleak Midwinter T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="bleak-midwinter-t-shirt" data-fav-name="Bleak Midwinter T-Shirt" data-fav-color="White" data-fav-price="22" data-fav-image="https://images.podos.io/n9djwckpvdrcoll0lgomsnvjlgumn7ytwyy425bqmpmupzsm.png.png?w=500&h=auto" aria-label="Save Bleak Midwinter T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=bleak-midwinter-t-shirt&colour=White" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Bleak Midwinter T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=solomons-bakery-t-shirt&colour=Black" class="block w-full h-full">
+                                    <img src="https://images.podos.io/1cgpawlt4nnv47eftwlsiizhs8uiqmkqih10immvyz1ba1qo.png.png?w=500&h=auto"
+                                        alt="Solomons Bakery T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="solomons-bakery-t-shirt" data-fav-name="Solomons Bakery T-Shirt" data-fav-color="Black" data-fav-price="22" data-fav-image="https://images.podos.io/1cgpawlt4nnv47eftwlsiizhs8uiqmkqih10immvyz1ba1qo.png.png?w=500&h=auto" aria-label="Save Solomons Bakery T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=solomons-bakery-t-shirt&colour=Black" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Solomons Bakery T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=the-final-message-t-shirt&colour=Black" class="block w-full h-full">
+                                    <img src="https://images.podos.io/dte35wmemub2qihgpv3deqiem3eq4gc3tve1no3gkajuprtx.png.png?w=500&h=auto"
+                                        alt="Letter to Tom Shelby T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="the-final-message-t-shirt" data-fav-name="Letter to Tom Shelby T-Shirt" data-fav-color="Black" data-fav-price="22" data-fav-image="https://images.podos.io/dte35wmemub2qihgpv3deqiem3eq4gc3tve1no3gkajuprtx.png.png?w=500&h=auto" aria-label="Save Letter to Tom Shelby T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=the-final-message-t-shirt&colour=Black" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Letter to Tom Shelby T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=peaky-blinders-king-of-hearts-t-shirt&colour=White" class="block w-full h-full">
+                                    <img src="https://images.podos.io/llcxjrqikrwtzix4ug9rrij2xxsupe2x5rmqyjmupi7pbtlx.png.png?w=500&h=auto"
+                                        alt="King of Hearts (Back Print) T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="peaky-blinders-king-of-hearts-t-shirt" data-fav-name="King of Hearts Back Print" data-fav-color="White" data-fav-price="30" data-fav-image="https://images.podos.io/llcxjrqikrwtzix4ug9rrij2xxsupe2x5rmqyjmupi7pbtlx.png.png?w=500&h=auto" aria-label="Save King of Hearts Back Print to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=peaky-blinders-king-of-hearts-t-shirt&colour=White" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    King of Hearts Back Print
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£30</p>
+                        </div>
+
+                        <div class="group shrink-0 w-[140px] sm:w-[160px] lg:w-[168px] text-center">
+                            <div class="aspect-square relative overflow-hidden mb-2">
+                                <a href="product.htm?id=shelby-co-ltd-peaky-blinders-t-shirt&colour=Slate%20Grey" class="block w-full h-full">
+                                    <img src="https://images.podos.io/qahfm2dizlfqk5vqwtsjie4dpzz1qwxwzjv6rbbphljj5knz.png.png?w=500&h=auto"
+                                        alt="Shelby Co. Ltd T-Shirt" class="w-full h-full object-contain">
+                                </a>
+                                <button type="button" data-fav-toggle data-fav-id="shelby-co-ltd-peaky-blinders-t-shirt" data-fav-name="Shelby Co. Ltd T-Shirt" data-fav-color="Slate Grey" data-fav-price="22" data-fav-image="https://images.podos.io/qahfm2dizlfqk5vqwtsjie4dpzz1qwxwzjv6rbbphljj5knz.png.png?w=500&h=auto" aria-label="Save Shelby Co. Ltd T-Shirt to favourites" aria-pressed="false" class="absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                                    <i class="fa-regular fa-heart text-[11px]"></i>
+                                </button>
+                            </div>
+                            <a href="product.htm?id=shelby-co-ltd-peaky-blinders-t-shirt&colour=Slate%20Grey" class="block">
+                                <h4 class="text-xs sm:text-sm font-bold font-courier-prime leading-tight text-black line-clamp-2 mb-1 group-hover:text-brand-burgundy transition-colors">
+                                    Shelby Co. Ltd T-Shirt
+                                </h4>
+                            </a>
+                            <p class="text-xs sm:text-sm font-courier-prime text-neutral-800">£22</p>
+                        </div>
+                    </div>
+
+                    <div class="hidden sm:flex absolute -right-2 top-1/3 -translate-y-1/2 w-8 h-8 rounded-full bg-white shadow-md items-center justify-center cursor-pointer hover:bg-neutral-100 border border-neutral-200">
+                        <i class="fa-solid fa-chevron-right text-xs text-neutral-700"></i>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <a href="#bestsellers" class="inline-block bg-brand-navy hover:bg-black text-white font-bold px-10 py-3 text-xs sm:text-sm uppercase tracking-wider font-courier-prime transition-colors">
+                        Shop Best Sellers
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-full">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-0 p-0 m-0 w-full">
+                <div class="aspect-square overflow-hidden">
+                    <img src="https://images.podos.io/lsopvwfqlzwz5vhvvfpkui2chjwl8wjwzpcyujhlfqu7jq8e.jpeg.jpg?w=600&h=auto"
+                        alt="Peaky Blinders Lifestyle" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-square overflow-hidden">
+                    <img src="https://images.podos.io/4gvgug6wxdzbmne0kla9cq6ngvpnvmwtcwmmw1qptufpmtt1.jpeg.jpg?w=600&h=auto"
+                        alt="Peaky Blinders Lifestyle" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-square overflow-hidden">
+                    <img src="https://images.podos.io/j44yoyuyk843lwwr6op9uyeq21mla9y8grn95z35s0gg2avx.jpeg.jpg?w=600&h=auto"
+                        alt="Peaky Blinders Lifestyle" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-square overflow-hidden">
+                    <img src="https://images.podos.io/lgsc72oykkevifapy2lnnjrtwpl2ppkvlglwg1w5qsfrcw6l.jpeg.jpg?w=600&h=auto"
+                        alt="Peaky Blinders Lifestyle" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section id="story" class="bg-brand-navy text-white py-16 md:py-20 px-6 sm:px-12 lg:px-20">
+            <div class="max-w-5xl mx-auto text-left">
+                <h3 class="text-xl sm:text-2xl md:text-3xl font-bold uppercase tracking-wide mb-6 font-courier-prime">
+                    By Order of the Peaky Blinders
+                </h3>
+                <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed mb-6 font-courier-prime">
+                    Step into the world of <em>Peaky Blinders</em> with the official merchandise range that celebrates the show’s unmistakable style, atmosphere, and unforgettable characters. Our range captures the spirit of the series through bold graphics, vintage-inspired details, and designs that pay tribute to the iconic moments fans love. From t-shirts, sweatshirt, hoodies and accessories, every piece is created to bring a touch of the show’s character into everyday life.
+                </p>
+                <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed font-courier-prime">
+                    Working closely with the creative team behind the iconic show, we ensure that each item reflects the authenticity and attitude that made the series a global phenomenon. Whether you’re drawn to the striking visuals, memorable quotes, or distinctive personality of the cast, this is the place to find high-quality goods designed for fans who want to carry a bit of Birmingham’s grit and charm with them.
+                </p>
+            </div>
+        </section>
+
+        <section class="w-full overflow-hidden">
+            <img src="https://images.podos.io/hvcaumtdcxggrswamicygj4t6ejnlyqs3npkxaz3dt23rdvs.jpeg.jpg?w=1920&h=auto"
+                alt="Peaky Blinders" class="w-full h-auto object-cover max-h-[500px]">
+        </section>
+
+        <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+            <div class="text-center mb-8">
+                <h2 class="text-lg sm:text-xl md:text-2xl font-bold uppercase tracking-wide font-courier-prime">
+                    The Best from the Garrison Tailors
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+                <a href="#categories" class="group block text-center">
+                    <div class="aspect-[4/5] overflow-hidden bg-neutral-100 mb-2.5">
+                        <img src="https://images.podos.io/js9ykogwsaaitietjhpfl4vn1nce9e7hbgslb4pmp1hzvglv.jpeg.jpg?w=600&h=auto"
+                            alt="Men's Bestsellers" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xs sm:text-sm font-bold group-hover:text-brand-burgundy transition-colors">
+                        Men's Bestsellers
+                    </h4>
+                </a>
+
+                <a href="#categories" class="group block text-center">
+                    <div class="aspect-[4/5] overflow-hidden bg-neutral-100 mb-2.5">
+                        <img src="https://images.podos.io/pawws9nprrlzhvo14hsqb0vhyrej7vdqs67brzw75ysgylct.jpeg.jpg?w=600&h=auto"
+                            alt="Women's Bestsellers" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xs sm:text-sm font-bold group-hover:text-brand-burgundy transition-colors">
+                        Women's Bestsellers
+                    </h4>
+                </a>
+
+                <a href="#categories" class="group block text-center">
+                    <div class="aspect-[4/5] overflow-hidden bg-neutral-100 mb-2.5">
+                        <img src="https://images.podos.io/1gl0c2482eg7tfp0tvbz3yopeilwczcxifjqdyidxvd7emte.png.png?w=600&h=auto"
+                            alt="Oversized Collection" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xs sm:text-sm font-bold group-hover:text-brand-burgundy transition-colors">
+                        Oversized Collection
+                    </h4>
+                </a>
+
+                <a href="#categories" class="group block text-center">
+                    <div class="aspect-[4/5] overflow-hidden bg-neutral-100 mb-2.5">
+                        <img src="https://images.podos.io/0ijp3bzibo51v7f4bnoix8jzsqjsnfauqnorfd1a53oukcd3.jpeg.jpg?w=600&h=auto"
+                            alt="Shop Gifts" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xs sm:text-sm font-bold group-hover:text-brand-burgundy transition-colors">
+                        Shop Gifts
+                    </h4>
+                </a>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="#categories" class="inline-block bg-brand-navy hover:bg-black text-white font-bold px-10 py-3 text-xs sm:text-sm uppercase tracking-wider font-courier-prime transition-colors shadow">
+                    Shop All
+                </a>
+            </div>
+        </section>
+
+        <section class="bg-brand-burgundy text-white pt-10 pb-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-[1200px] mx-auto text-center">
+                <h3 class="text-sm sm:text-base font-bold uppercase tracking-widest font-courier-prime mb-8">
+                    Shelby Quality Guaranteed
+                </h3>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="w-10 h-10 flex items-center justify-center text-2xl text-white mb-2">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h4 class="font-bold text-[11px] sm:text-xs uppercase tracking-wider font-courier-prime">100% Organic Cotton</h4>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <div class="w-10 h-10 flex items-center justify-center text-2xl text-white mb-2">
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                        <h4 class="font-bold text-[11px] sm:text-xs uppercase tracking-wider font-courier-prime">Worldwide Shipping</h4>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <div class="w-10 h-10 flex items-center justify-center text-2xl text-white mb-2">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+                        <h4 class="font-bold text-[11px] sm:text-xs uppercase tracking-wider font-courier-prime">Hassle-Free Returns</h4>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <div class="w-10 h-10 flex items-center justify-center text-2xl text-white mb-2">
+                            <i class="fa-solid fa-box-open"></i>
+                        </div>
+                        <h4 class="font-bold text-[11px] sm:text-xs uppercase tracking-wider font-courier-prime">Plastic Free Mailers</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-black text-white pt-16 pb-12 px-6 sm:px-10 lg:px-16">
+            <div class="max-w-xl mx-auto">
+                <div class="text-center mb-6">
+                    <h2 class="text-xl sm:text-2xl font-bold font-courier-prime text-white mb-3">
+                        Don't Miss Out
+                    </h2>
+                    <p class="text-white text-xs sm:text-sm font-courier-prime text-center leading-relaxed max-w-[460px] mx-auto mb-8">
+                        Stay up to date on our latest product launches, offers and store updates. By order of the Peaky Blinders.
+                    </p>
+                </div>
+
+                <form class="w-full max-w-[460px] mx-auto flex flex-col items-start" onsubmit="event.preventDefault();">
+                    <div class="w-full relative mb-4">
+                        <div class="relative h-[50px] border border-white bg-black">
+                            <input type="text" placeholder="First name" required
+                                class="w-full h-full bg-transparent px-4 text-white text-sm sm:text-base font-courier-prime placeholder-white focus:outline-none">
+                            <span class="absolute right-3 -bottom-2.5 bg-black px-1 text-[11px] font-courier-prime text-white leading-none">This field is required</span>
+                        </div>
+                    </div>
+
+                    <div class="w-full relative mb-4">
+                        <div class="relative h-[50px] border border-white bg-black">
+                            <input type="email" placeholder="Email" required
+                                class="w-full h-full bg-transparent px-4 text-white text-sm sm:text-base font-courier-prime placeholder-white focus:outline-none">
+                            <span class="absolute right-3 -bottom-2.5 bg-black px-1 text-[11px] font-courier-prime text-white leading-none">This field is required</span>
+                        </div>
+                    </div>
+
+                    <button type="submit"
+                        class="bg-[#2b3a4a] hover:bg-neutral-800 text-white font-bold font-courier-prime text-sm px-7 py-3 transition-colors cursor-pointer border border-transparent">
+                        Subscribe
+                    </button>
+
+                    <a href="#" class="text-white text-xs sm:text-sm font-courier-prime hover:underline mt-5 block">
+                        Privacy policy
+                    </a>
+                </form>
+
+                <div class="flex justify-between items-center max-w-[580px] mx-auto px-6 mt-12 mb-8">
+                    <a href="https://www.instagram.com/peakyblinders/?hl=en" target="_blank" rel="noopener noreferrer" class="text-white hover:text-neutral-400 transition-colors inline-block" aria-label="Instagram">
+                        <svg class="w-9 h-9 fill-current" viewBox="0 0 448 512">
+                            <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/PeakyBlinders/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-neutral-400 transition-colors inline-block" aria-label="Facebook">
+                        <svg class="w-9 h-9 fill-current" viewBox="0 0 448 512">
+                            <path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@PeakyBlinders?themeRefresh=1" target="_blank" rel="noopener noreferrer" class="text-white hover:text-neutral-400 transition-colors inline-block" aria-label="YouTube">
+                        <svg class="w-11 h-9 fill-current" viewBox="0 0 576 512">
+                            <path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <p class="text-white font-courier-prime text-[10px] sm:text-[11px] text-center leading-relaxed max-w-3xl mx-auto px-4 pb-6">
+                    PEAKY BLINDERS &copy; 2013 - 2026 Garrison Drama Limited. Peaky Blinders is a registered trademark, used under licence<br>
+                    from Banijay Entertainment.
+                </p>
+            </div>
+        </section>
+
+        <section class="w-full overflow-hidden bg-black">
+            <img src="https://images.podos.io/rxpvnaxniioramesplxb3ql6emrrbanpncpqnet5ivl8naoy.jpeg.jpg?w=1920&h=auto"
+                alt="Peaky Blinders Poster Wall" class="w-full h-auto object-cover max-h-[420px]">
+        </section>
+
+        <footer class="bg-black text-white pt-14 pb-10 px-6 sm:px-10 lg:px-16 border-t border-neutral-900 font-courier-prime">
+            <div class="max-w-[1400px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-xs">
+                <div>
+                    <h5 class="font-bold text-sm uppercase mb-4 text-white">Menu</h5>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Men</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Women</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">T-Shirts</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sweatshirts & Hoodies</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Oversized</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Accessories</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Gift Guide</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-sm uppercase mb-4 text-white">Help</h5>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Centre</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">My Order</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Delivery</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Returns & Exchanges</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sizing</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Report Trademark Infringement</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Sale</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-sm uppercase mb-4 text-white">Pay With Confidence</h5>
+                    <p class="text-neutral-400 leading-relaxed mb-4">
+                        Our products are made from sustainable materials and printed in a renewable energy powered factory.
+                    </p>
+                    <p class="text-[11px] text-neutral-400 leading-relaxed mb-4">
+                        Our cart is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Terms of Service</a> apply.
+                    </p>
+                    <div class="flex items-center gap-3 text-2xl text-neutral-300">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-amex"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-sm uppercase mb-4 text-white">Currency</h5>
+                    <div class="flex gap-3 text-base text-neutral-400">
+                        <span class="text-white border-b border-white pb-0.5 cursor-pointer">£</span>
+                        <span class="hover:text-white cursor-pointer">$</span>
+                        <span class="hover:text-white cursor-pointer">€</span>
+                        <span class="hover:text-white cursor-pointer">$</span>
+                        <span class="hover:text-white cursor-pointer">$</span>
+                        <span class="hover:text-white cursor-pointer">¥</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="bg-[#474948] py-2.5 px-4 text-center">
+            <div class="flex justify-center items-center flex-wrap gap-8 text-xs sm:text-sm font-courier-prime text-white">
+                <a href="#" class="hover:underline transition-colors">Contact</a>
+                <a href="#" class="hover:underline transition-colors">Terms</a>
+                <a href="#" class="hover:underline transition-colors">Remill</a>
+                <a href="#" class="hover:underline transition-colors">Shipping</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="./src/favorites-store.js"></script>
+    <script src="./src/basket-store.js"></script>
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('menu-icon');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Basket | Peaky Blinders</title>
+</head>
+
+<body class="font-courier-prime bg-white text-black antialiased selection:bg-brand-navy selection:text-white min-h-screen flex flex-col">
+
+    <div class="bg-brand-topbar text-white text-[11px] sm:text-xs font-roboto-condensed tracking-wider uppercase text-center py-2 px-4 flex items-center justify-center gap-1.5">
+        <i class="fa-solid fa-bullhorn text-[11px] text-white"></i>
+        <span>10% off with code <strong class="font-bold">TAKE10</strong>. Limited time. <span class="italic lowercase">Excludes sale items.</span></span>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-black text-white w-full">
+        <div class="max-w-[1140px] mx-auto px-4 h-[68px] md:h-[80px] flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+                <button id="mobile-menu-btn" class="lg:hidden text-white text-xl p-2 focus:outline-none cursor-pointer" aria-label="Toggle Navigation">
+                    <i id="menu-icon" class="fa-solid fa-bars"></i>
+                </button>
+                <a href="index.htm" class="block w-[150px] sm:w-[175px] md:w-[190px] shrink-0">
+                    <img src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
+                        alt="Peaky Blinders Official Merchandise" class="w-full h-auto">
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-4 xl:gap-5 font-roboto-condensed uppercase text-[15px] font-normal text-white whitespace-nowrap ml-2">
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Men</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Women</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">T-Shirts</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Sweatshirts &amp; Hoodies</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Oversized</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Accessories</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Gift Guide</a>
+                </nav>
+            </div>
+
+            <div class="flex items-center gap-4 sm:gap-5 shrink-0">
+                <div class="cursor-pointer text-base sm:text-lg font-light text-white hover:text-neutral-300 transition-colors">
+                    <span>£</span>
+                </div>
+                <a href="search.htm" class="text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="favorites.htm" id="fav-link" class="relative text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Favourites">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="fav-count" class="hidden absolute -top-1.5 -right-2 bg-brand-topbar text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center font-sans">0</span>
+                </a>
+                <a href="basket.htm" id="bag-link" class="relative text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="bag-count" class="hidden absolute -top-1.5 -right-2 bg-brand-topbar text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center font-sans">0</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-neutral-950 border-t border-neutral-800 px-6 py-6 transition-all duration-300">
+            <div class="flex flex-col gap-3 font-roboto-condensed uppercase tracking-wider text-sm">
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Men</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Women</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">T-Shirts</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Sweatshirts &amp; Hoodies</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Oversized</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Accessories</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Gift Guide</a>
+                <a href="favorites.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Favourites</a>
+                <div class="pt-3 flex items-center gap-2 text-neutral-400 text-xs">
+                    <span>Currency: £ (GBP)</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 bg-white lg:bg-[linear-gradient(to_right,#ffffff_0%,#ffffff_66.666%,#f2f2f2_66.666%,#f2f2f2_100%)] min-[1140px]:bg-[linear-gradient(to_right,#ffffff_calc(50%+190px),#f2f2f2_calc(50%+190px))]">
+        <div class="max-w-[1140px] mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-[600px]">
+
+            <div class="lg:col-span-8 bg-white px-4 pt-6 pb-8 lg:pt-8 lg:pr-10">
+                <h1 id="bag-heading" class="font-courier-prime font-bold text-2xl text-black mb-4">Bag</h1>
+
+                <div id="empty-actions" class="hidden mb-10">
+                    <a href="men.htm" class="inline-block bg-brand-navy hover:bg-black text-white font-courier-prime font-bold text-xs uppercase tracking-wider px-6 py-3 transition-colors">
+                        Continue Shopping
+                    </a>
+                </div>
+
+                <div id="delivery-progress-wrap" class="mb-8 max-w-[550px]">
+                    <div class="flex items-center gap-2 mb-2 text-sm font-courier-prime text-black">
+                        <i class="fa-solid fa-truck text-sm"></i>
+                        <p id="delivery-progress-text"></p>
+                    </div>
+                    <div class="w-full h-[5px] bg-neutral-200 rounded overflow-hidden">
+                        <div id="delivery-progress-bar" class="h-full bg-brand-navy transition-all duration-300" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <div id="bag-items-list" class="space-y-6 mb-6"></div>
+
+                <div id="mobile-save-wrap" class="lg:hidden mb-8">
+                    <button id="save-bag-mobile" type="button" class="inline-flex items-center gap-2 text-sm font-courier-prime font-bold text-black hover:opacity-70 cursor-pointer">
+                        <i class="fa-solid fa-share-nodes text-sm"></i>
+                        <span>Save bag for later</span>
+                    </button>
+                </div>
+
+                <section id="upsell-section" class="mt-8 pt-2">
+                    <div class="flex items-center justify-between gap-3 mb-4">
+                        <h4 class="font-courier-prime font-bold text-base sm:text-lg text-black">Unlock free delivery</h4>
+                        <div class="flex items-center gap-2">
+                            <button id="upsell-prev" type="button" aria-label="Previous items" class="w-8 h-8 rounded-full border border-neutral-200 bg-white flex items-center justify-center text-neutral-600 hover:border-black hover:text-black cursor-pointer transition-colors">
+                                <i class="fa-solid fa-chevron-left text-xs"></i>
+                            </button>
+                            <button id="upsell-next" type="button" aria-label="Next items" class="w-8 h-8 rounded-full border border-neutral-200 bg-white flex items-center justify-center text-neutral-600 hover:border-black hover:text-black cursor-pointer transition-colors">
+                                <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="upsell-scroller" class="flex gap-3 overflow-x-auto pb-2 scroll-smooth scrollbar-none"></div>
+                </section>
+            </div>
+
+            <div class="lg:col-span-4 bg-[#f2f2f2] px-4 py-6 lg:py-8 lg:px-8">
+                <h2 class="hidden lg:block font-courier-prime font-bold text-2xl text-black mb-5">Checkout</h2>
+
+                <div class="mb-5">
+                    <button id="coupon-toggle-btn" type="button" class="w-full flex items-center justify-between font-courier-prime font-bold text-sm text-black mb-3 cursor-pointer">
+                        <span>Add a coupon code</span>
+                        <i id="coupon-chevron" class="fa-solid fa-chevron-up text-xs transition-transform"></i>
+                    </button>
+
+                    <div id="coupon-box">
+                        <form id="coupon-form" class="flex items-stretch gap-2">
+                            <input id="coupon-input" type="text" placeholder="Gift card or coupon code"
+                                class="flex-1 min-w-0 h-[44px] bg-white border border-[#dfdfdf] px-3 text-sm font-courier-prime placeholder-[#767676] text-black focus:outline-none focus:border-black">
+                            <button type="submit" class="px-5 h-[44px] border border-black bg-transparent hover:bg-black hover:text-white font-courier-prime font-bold text-sm transition-colors cursor-pointer shrink-0">
+                                Apply
+                            </button>
+                        </form>
+                        <p id="coupon-feedback" class="hidden text-xs font-courier-prime mt-2"></p>
+                    </div>
+                </div>
+
+                <div id="discount-row" class="hidden justify-between items-center font-courier-prime text-sm text-emerald-800 pb-2">
+                    <span>Discount (<span id="discount-code-label"></span>)</span>
+                    <span id="discount-value">-£0.00</span>
+                </div>
+
+                <div class="flex justify-between items-center font-courier-prime font-bold text-base text-black py-2 mb-4">
+                    <span>Subtotal</span>
+                    <span id="subtotal-value">£0.00</span>
+                </div>
+
+                <div id="checkout-actions" class="mb-7">
+                    <div class="grid grid-cols-2 lg:grid-cols-1 gap-2">
+                        <button id="paypal-btn" type="button" class="w-full h-[46px] bg-[#e9e9e9] hover:bg-neutral-300 flex items-center justify-center rounded-[2px] cursor-pointer transition-colors">
+                            <span class="font-sans italic font-extrabold text-base tracking-tight">
+                                <span class="text-[#003087]">Pay</span><span class="text-[#0079C1]">Pal</span>
+                            </span>
+                        </button>
+
+                        <p class="hidden lg:block text-center text-xs font-courier-prime text-black my-1">or</p>
+
+                        <button id="card-pay-btn" type="button" class="w-full h-[46px] bg-brand-navy hover:bg-black text-white font-courier-prime font-bold text-sm rounded-[2px] cursor-pointer transition-colors">
+                            <span class="lg:hidden">Card</span>
+                            <span class="hidden lg:inline">Pay by Card</span>
+                        </button>
+                    </div>
+
+                    <div class="flex lg:hidden items-center justify-between text-xs font-courier-prime text-black mt-4 px-2">
+                        <span class="inline-flex items-center gap-1.5"><i class="fa-solid fa-lock text-xs"></i> Secure</span>
+                        <span class="inline-flex items-center gap-1.5"><i class="fa-solid fa-truck-fast text-xs"></i> Fast delivery</span>
+                    </div>
+                </div>
+
+                <div class="hidden lg:block">
+                    <h4 class="font-courier-prime font-bold text-base text-black mb-3">Quick help</h4>
+                    <ul class="space-y-3 text-sm font-courier-prime font-bold text-black mb-6">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-info text-sm mt-0.5 text-neutral-700"></i>
+                            <span>Easy returns &amp; exchanges</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-info text-sm mt-0.5 text-neutral-700"></i>
+                            <span>Tracked Delivery</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-info text-sm mt-0.5 text-neutral-700"></i>
+                            <span>Secure checkout</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-info text-sm mt-0.5 text-neutral-700"></i>
+                            <span>Better for you, better for the planet</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-info text-sm mt-0.5 text-neutral-700"></i>
+                            <span>Rated Excellent on Trustpilot</span>
+                        </li>
+                    </ul>
+
+                    <button id="save-bag-desktop" type="button" class="inline-flex items-center gap-2 text-sm font-courier-prime font-bold text-black hover:opacity-70 cursor-pointer">
+                        <i class="fa-solid fa-share-nodes text-sm"></i>
+                        <span>Save bag for later</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-black text-white pt-14 pb-10 px-4 font-courier-prime">
+        <div class="max-w-[1140px] mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 text-sm">
+            <div class="lg:col-span-2">
+                <h5 class="font-bold text-base mb-4 text-white">Menu</h5>
+                <ul class="space-y-2 text-neutral-200">
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Men</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Women</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">T-Shirts</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Sweatshirts &amp; Hoodies</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Oversized</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Accessories</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Gift Guide</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h5 class="font-bold text-base mb-4 text-white">Help</h5>
+                <ul class="space-y-2 text-neutral-200">
+                    <li><a href="#" class="hover:text-white transition-colors">Help Centre</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">My Order</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Delivery</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Returns &amp; Exchanges</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Sizing</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Report Trademark Infringement</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Terms of Sale</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-4">
+                <h5 class="font-bold text-base mb-4 text-white">Pay With Confidence</h5>
+                <p class="text-neutral-200 leading-relaxed mb-4">
+                    Our products are made from sustainable materials and printed in a renewable energy powered factory.
+                </p>
+                <p class="text-xs text-neutral-300 leading-relaxed mb-4">
+                    Our cart is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Terms of Service</a> apply.
+                </p>
+                <div class="flex items-center gap-3 text-3xl text-white pt-1">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-amex"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4">
+                <h5 class="font-bold text-base mb-4 text-white">Currency</h5>
+                <div class="flex gap-3 text-lg text-neutral-300">
+                    <span class="text-white border-b border-white pb-0.5 cursor-pointer">£</span>
+                    <span class="hover:text-white cursor-pointer">$</span>
+                    <span class="hover:text-white cursor-pointer">€</span>
+                    <span class="hover:text-white cursor-pointer">$</span>
+                    <span class="hover:text-white cursor-pointer">$</span>
+                    <span class="hover:text-white cursor-pointer">¥</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="bg-[#474948] py-2.5 px-4 text-center">
+        <div class="flex justify-center items-center flex-wrap gap-8 text-xs sm:text-sm font-courier-prime text-white">
+            <a href="#" class="hover:underline transition-colors">Contact</a>
+            <a href="#" class="hover:underline transition-colors">Terms</a>
+            <a href="#" class="hover:underline transition-colors">Remill</a>
+            <a href="#" class="hover:underline transition-colors">Shipping</a>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md p-6 relative shadow-2xl font-courier-prime text-center">
+            <button id="checkout-modal-close" type="button" class="absolute top-4 right-4 text-neutral-500 hover:text-black text-lg cursor-pointer" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="w-12 h-12 rounded-full bg-brand-navy text-white flex items-center justify-center mx-auto mb-4 text-lg">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="text-xl font-bold text-black mb-2">Order Confirmed</h3>
+            <p class="text-sm text-neutral-700 mb-5">By order of the Peaky Blinders. Your order has been placed successfully.</p>
+            <a href="men.htm" class="inline-block bg-brand-navy hover:bg-black text-white font-bold text-xs uppercase tracking-wider px-8 py-3 transition-colors">
+                Continue Shopping
+            </a>
+        </div>
+    </div>
+
+    <div id="bag-toast" class="hidden fixed bottom-6 right-6 z-50 bg-black text-white px-5 py-3 text-xs font-courier-prime shadow-lg border border-neutral-700"></div>
+
+    <script src="./src/favorites-store.js"></script>
+    <script src="./src/basket-store.js"></script>
+    <script src="./src/products.js"></script>
+    <script src="./src/product-details.js"></script>
+    <script>
+        const FREE_DELIVERY_GOAL = 50;
+        const SIZE_LABEL_MAP = { XXL: '2XL', XXXL: '3XL', XXXXL: '4XL', XXXXXL: '5XL' };
+        const UPSELL_IDS = [
+            'solomons-bakery-tote-bag',
+            'peaky-blinders-stables-tote-bag',
+            'no-fking-fighting-tote-bag',
+            'bleak-midwinter-tote-bag',
+            'tommy-shelby-bootleg-tote-bag',
+            'peaky-blinders-under-new-management-t-shirt',
+            'shelby-co-ltd-peaky-blinders-t-shirt',
+            'shelby-dry-gin-t-shirt'
+        ];
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        const bagHeadingEl = document.getElementById('bag-heading');
+        const emptyActionsEl = document.getElementById('empty-actions');
+        const deliveryWrapEl = document.getElementById('delivery-progress-wrap');
+        const deliveryTextEl = document.getElementById('delivery-progress-text');
+        const deliveryBarEl = document.getElementById('delivery-progress-bar');
+        const itemsListEl = document.getElementById('bag-items-list');
+        const mobileSaveWrapEl = document.getElementById('mobile-save-wrap');
+        const saveBagDesktopEl = document.getElementById('save-bag-desktop');
+        const upsellSectionEl = document.getElementById('upsell-section');
+        const upsellScrollerEl = document.getElementById('upsell-scroller');
+        const subtotalEl = document.getElementById('subtotal-value');
+        const discountRowEl = document.getElementById('discount-row');
+        const discountCodeLabelEl = document.getElementById('discount-code-label');
+        const discountValueEl = document.getElementById('discount-value');
+        const checkoutActionsEl = document.getElementById('checkout-actions');
+        const couponInputEl = document.getElementById('coupon-input');
+        const couponFeedbackEl = document.getElementById('coupon-feedback');
+        const toastEl = document.getElementById('bag-toast');
+
+        function displaySizeLabel(raw) {
+            return SIZE_LABEL_MAP[raw] || raw;
+        }
+
+        function showToast(msg) {
+            toastEl.textContent = msg;
+            toastEl.classList.remove('hidden');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => toastEl.classList.add('hidden'), 2600);
+        }
+
+        function renderUpsells() {
+            const products = Array.isArray(window.PEAKY_PRODUCTS) ? window.PEAKY_PRODUCTS : [];
+            const details = window.PEAKY_PRODUCT_DETAILS || {};
+            const upsells = UPSELL_IDS.map(id => products.find(p => p.id === id)).filter(Boolean);
+
+            upsellScrollerEl.innerHTML = '';
+            upsells.forEach(p => {
+                const defaultColor = p.variants?.[0]?.color || '';
+                const defaultSize = p.variants?.[0]?.sizes?.[0]?.size || '';
+                const href = `product.htm?id=${encodeURIComponent(p.id)}${defaultColor ? '&colour=' + encodeURIComponent(defaultColor) : ''}`;
+                const imgSrc = details[p.id]?.lifestyle?.[0]?.url || p.image;
+
+                const card = document.createElement('div');
+                card.className = 'w-full lg:w-[calc((100%-24px)/3)] shrink-0 flex lg:flex-col items-center lg:items-stretch justify-between gap-3 border-b border-neutral-100 pb-3 lg:border-b-0 lg:pb-0';
+
+                const desktopMedia = document.createElement('div');
+                desktopMedia.className = 'w-16 h-16 lg:w-full lg:h-auto lg:aspect-square relative bg-white overflow-hidden shrink-0';
+
+                const link = document.createElement('a');
+                link.href = href;
+                link.className = 'block w-full h-full';
+
+                const img = document.createElement('img');
+                img.src = imgSrc;
+                img.alt = p.name;
+                img.className = 'w-full h-full object-cover';
+                link.appendChild(img);
+
+                const plusOverlay = document.createElement('button');
+                plusOverlay.type = 'button';
+                plusOverlay.ariaLabel = `Add ${p.name} to bag`;
+                plusOverlay.className = 'hidden lg:flex absolute bottom-2.5 right-2.5 w-9 h-9 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors';
+                plusOverlay.innerHTML = '<i class="fa-solid fa-plus text-xs"></i>';
+                plusOverlay.addEventListener('click', e => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    window.PeakyBasket.addItem({
+                        id: p.id,
+                        name: p.name,
+                        image: p.image,
+                        color: defaultColor,
+                        size: defaultSize,
+                        price: p.price,
+                        regularPrice: p.price,
+                        onSale: false,
+                        qty: 1
+                    });
+                    renderBasket();
+                    showToast(`Added ${p.name} to bag`);
+                });
+
+                const favOverlay = document.createElement('button');
+                favOverlay.type = 'button';
+                favOverlay.setAttribute('data-fav-toggle', '');
+                favOverlay.setAttribute('data-fav-id', p.id);
+                favOverlay.setAttribute('data-fav-name', p.name);
+                favOverlay.setAttribute('data-fav-image', p.image);
+                favOverlay.setAttribute('data-fav-color', defaultColor);
+                favOverlay.setAttribute('data-fav-price', String(p.price || 0));
+                favOverlay.setAttribute('data-fav-regular-price', String(p.price || 0));
+                favOverlay.setAttribute('data-fav-on-sale', 'false');
+                favOverlay.ariaLabel = `Save ${p.name} to favourites`;
+                const isFaved = window.PeakyFavorites ? window.PeakyFavorites.hasItem(p.id) : false;
+                favOverlay.setAttribute('aria-pressed', isFaved ? 'true' : 'false');
+                favOverlay.className = 'hidden lg:flex absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.18)] items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors';
+                favOverlay.innerHTML = isFaved
+                    ? '<i class="fa-solid fa-heart text-xs text-brand-topbar"></i>'
+                    : '<i class="fa-regular fa-heart text-xs text-black"></i>';
+
+                desktopMedia.appendChild(link);
+                desktopMedia.appendChild(favOverlay);
+                desktopMedia.appendChild(plusOverlay);
+
+                const meta = document.createElement('div');
+                meta.className = 'flex-1 min-w-0 text-left lg:pt-2';
+
+                const titleLink = document.createElement('a');
+                titleLink.href = href;
+                titleLink.className = 'font-courier-prime font-bold text-sm text-black hover:underline block leading-snug';
+                titleLink.textContent = p.name;
+
+                const priceEl = document.createElement('p');
+                priceEl.className = 'font-courier-prime font-light text-sm text-black mt-0.5';
+                priceEl.textContent = `£${p.price}`;
+
+                meta.appendChild(titleLink);
+                meta.appendChild(priceEl);
+
+                const mobileAddBtn = document.createElement('button');
+                mobileAddBtn.type = 'button';
+                mobileAddBtn.className = 'lg:hidden border border-black px-4 py-2 font-courier-prime font-bold text-xs text-black hover:bg-black hover:text-white cursor-pointer transition-colors shrink-0';
+                mobileAddBtn.textContent = 'Add';
+                mobileAddBtn.addEventListener('click', () => {
+                    window.PeakyBasket.addItem({
+                        id: p.id,
+                        name: p.name,
+                        image: p.image,
+                        color: defaultColor,
+                        size: defaultSize,
+                        price: p.price,
+                        regularPrice: p.price,
+                        onSale: false,
+                        qty: 1
+                    });
+                    renderBasket();
+                    showToast(`Added ${p.name} to bag`);
+                });
+
+                card.appendChild(desktopMedia);
+                card.appendChild(meta);
+                card.appendChild(mobileAddBtn);
+                upsellScrollerEl.appendChild(card);
+            });
+        }
+
+        function renderBasket() {
+            const items = window.PeakyBasket.getItems();
+            const rawSubtotal = window.PeakyBasket.getSubtotal();
+            const coupon = window.PeakyBasket.getCoupon();
+            const discount = window.PeakyBasket.getDiscountAmount();
+            const finalTotal = Math.max(0, rawSubtotal - discount);
+
+            if (coupon && !couponInputEl.value) {
+                couponInputEl.value = coupon;
+            }
+
+            if (items.length === 0) {
+                bagHeadingEl.textContent = 'Bag is empty';
+                emptyActionsEl.classList.remove('hidden');
+                deliveryWrapEl.classList.add('hidden');
+                mobileSaveWrapEl.classList.add('hidden');
+                saveBagDesktopEl.classList.add('hidden');
+                saveBagDesktopEl.classList.remove('inline-flex');
+                upsellSectionEl.classList.add('hidden');
+                checkoutActionsEl.classList.add('hidden');
+                discountRowEl.classList.add('hidden');
+                itemsListEl.innerHTML = '';
+                subtotalEl.textContent = '£0.00';
+                return;
+            }
+
+            bagHeadingEl.textContent = 'Bag';
+            emptyActionsEl.classList.add('hidden');
+            deliveryWrapEl.classList.remove('hidden');
+            mobileSaveWrapEl.classList.remove('hidden');
+            saveBagDesktopEl.classList.remove('hidden');
+            saveBagDesktopEl.classList.add('inline-flex');
+            upsellSectionEl.classList.remove('hidden');
+            checkoutActionsEl.classList.remove('hidden');
+
+            const remaining = Math.max(0, FREE_DELIVERY_GOAL - finalTotal);
+            const pct = Math.min(100, Math.round((finalTotal / FREE_DELIVERY_GOAL) * 100));
+            deliveryBarEl.style.width = `${pct}%`;
+
+            if (remaining > 0) {
+                const formattedRem = Number.isInteger(remaining) ? remaining : remaining.toFixed(2);
+                deliveryTextEl.innerHTML = `You're <strong class="font-bold">£${formattedRem}</strong> away from free delivery`;
+            } else {
+                deliveryTextEl.innerHTML = `You've unlocked <strong class="font-bold">free UK delivery</strong>`;
+            }
+
+            itemsListEl.innerHTML = '';
+            items.forEach((item, idx) => {
+                const row = document.createElement('div');
+                row.className = idx < items.length - 1
+                    ? 'flex items-start justify-between gap-4 pb-6 border-b border-neutral-100'
+                    : 'flex items-start justify-between gap-4 pb-2';
+
+                const leftGroup = document.createElement('div');
+                leftGroup.className = 'flex items-start gap-4 flex-1 min-w-0';
+
+                const itemHref = `product.htm?id=${encodeURIComponent(item.id)}${item.color ? '&colour=' + encodeURIComponent(item.color) : ''}`;
+
+                const imgLink = document.createElement('a');
+                imgLink.href = itemHref;
+                imgLink.className = 'w-24 h-24 sm:w-28 sm:h-28 shrink-0 bg-white overflow-hidden block';
+
+                const img = document.createElement('img');
+                img.src = item.image;
+                img.alt = item.name;
+                img.className = 'w-full h-full object-cover';
+                imgLink.appendChild(img);
+
+                const desc = document.createElement('div');
+                desc.className = 'flex-1 min-w-0 font-courier-prime text-left';
+
+                const nameLink = document.createElement('a');
+                nameLink.href = itemHref;
+                nameLink.className = 'font-bold text-sm sm:text-base text-black hover:underline block mb-1 leading-snug';
+                nameLink.textContent = item.name;
+
+                const variantInfo = document.createElement('p');
+                variantInfo.className = 'text-sm text-black mb-1';
+                const sizeText = item.size ? ` (size ${displaySizeLabel(item.size)})` : '';
+                variantInfo.textContent = `${item.color}${sizeText}`;
+
+                const priceLine = document.createElement('p');
+                priceLine.className = 'text-sm text-black flex items-center gap-1.5';
+                const linePrice = ((Number(item.price) || 0) * (Number(item.qty) || 1)).toFixed(2);
+                priceLine.innerHTML = `<i class="fa-solid fa-tag text-xs text-neutral-700"></i><span>£${linePrice}</span>`;
+
+                desc.appendChild(nameLink);
+                desc.appendChild(variantInfo);
+                desc.appendChild(priceLine);
+
+                leftGroup.appendChild(imgLink);
+                leftGroup.appendChild(desc);
+
+                const actions = document.createElement('div');
+                actions.className = 'flex flex-col items-end gap-2.5 shrink-0';
+
+                const qtyWrap = document.createElement('div');
+                qtyWrap.className = 'relative w-[92px] sm:w-[104px] h-[44px] border border-[#dfdfdf] bg-white flex items-center';
+
+                const qtyLabel = document.createElement('label');
+                qtyLabel.className = 'absolute -top-2 left-2 bg-white px-1 text-[11px] text-[#767676] font-courier-prime leading-none';
+                qtyLabel.textContent = 'Quantity';
+
+                const qtySel = document.createElement('select');
+                qtySel.ariaLabel = 'Quantity';
+                qtySel.className = 'w-full h-full bg-transparent px-3 pr-7 text-sm font-courier-prime text-black appearance-none cursor-pointer focus:outline-none';
+                for (let q = 1; q <= 10; q++) {
+                    const opt = document.createElement('option');
+                    opt.value = q;
+                    opt.textContent = q;
+                    if (q === Number(item.qty)) opt.selected = true;
+                    qtySel.appendChild(opt);
+                }
+                qtySel.addEventListener('change', () => {
+                    window.PeakyBasket.updateQty(idx, Number(qtySel.value));
+                    renderBasket();
+                });
+
+                const caret = document.createElement('i');
+                caret.className = 'fa-solid fa-caret-down absolute right-2.5 text-xs text-black pointer-events-none';
+
+                qtyWrap.appendChild(qtyLabel);
+                qtyWrap.appendChild(qtySel);
+                qtyWrap.appendChild(caret);
+
+                const removeBtn = document.createElement('button');
+                removeBtn.type = 'button';
+                removeBtn.className = 'inline-flex items-center gap-1.5 text-xs sm:text-sm font-courier-prime text-black hover:opacity-60 cursor-pointer';
+                removeBtn.innerHTML = '<i class="fa-regular fa-trash-can text-xs"></i><span>Remove</span>';
+                removeBtn.addEventListener('click', () => {
+                    window.PeakyBasket.removeItem(idx);
+                    renderBasket();
+                });
+
+                actions.appendChild(qtyWrap);
+                actions.appendChild(removeBtn);
+
+                row.appendChild(leftGroup);
+                row.appendChild(actions);
+                itemsListEl.appendChild(row);
+            });
+
+            if (discount > 0) {
+                discountRowEl.classList.remove('hidden');
+                discountRowEl.classList.add('flex');
+                discountCodeLabelEl.textContent = coupon;
+                discountValueEl.textContent = `-£${discount.toFixed(2)}`;
+            } else {
+                discountRowEl.classList.add('hidden');
+                discountRowEl.classList.remove('flex');
+            }
+
+            subtotalEl.textContent = `£${finalTotal.toFixed(2)}`;
+        }
+
+        document.getElementById('coupon-toggle-btn').addEventListener('click', () => {
+            document.getElementById('coupon-box').classList.toggle('hidden');
+            document.getElementById('coupon-chevron').classList.toggle('rotate-180');
+        });
+
+        document.getElementById('coupon-form').addEventListener('submit', e => {
+            e.preventDefault();
+            const val = couponInputEl.value.trim().toUpperCase();
+            if (!val) {
+                window.PeakyBasket.setCoupon('');
+                couponFeedbackEl.classList.add('hidden');
+                renderBasket();
+                return;
+            }
+            if (val === 'TAKE10') {
+                window.PeakyBasket.setCoupon('TAKE10');
+                couponFeedbackEl.textContent = 'Code TAKE10 applied (10% off eligible items)';
+                couponFeedbackEl.className = 'text-xs font-courier-prime mt-2 text-emerald-800';
+                renderBasket();
+            } else {
+                window.PeakyBasket.setCoupon('');
+                couponFeedbackEl.textContent = 'Invalid coupon code. Try TAKE10 for 10% off.';
+                couponFeedbackEl.className = 'text-xs font-courier-prime mt-2 text-red-700';
+                renderBasket();
+            }
+        });
+
+        document.getElementById('upsell-prev').addEventListener('click', () => {
+            upsellScrollerEl.scrollBy({ left: -260, behavior: 'smooth' });
+        });
+        document.getElementById('upsell-next').addEventListener('click', () => {
+            upsellScrollerEl.scrollBy({ left: 260, behavior: 'smooth' });
+        });
+
+        ['save-bag-desktop', 'save-bag-mobile'].forEach(id => {
+            const btn = document.getElementById(id);
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    showToast('Your bag has been saved in this browser');
+                });
+            }
+        });
+
+        const checkoutModal = document.getElementById('checkout-modal');
+        function handleCheckout() {
+            if (window.PeakyBasket.getTotalCount() === 0) return;
+            window.PeakyBasket.clear();
+            renderBasket();
+            checkoutModal.classList.remove('hidden');
+        }
+        document.getElementById('paypal-btn').addEventListener('click', handleCheckout);
+        document.getElementById('card-pay-btn').addEventListener('click', handleCheckout);
+        document.getElementById('checkout-modal-close').addEventListener('click', () => checkoutModal.classList.add('hidden'));
+        checkoutModal.addEventListener('click', e => {
+            if (e.target === checkoutModal) checkoutModal.classList.add('hidden');
+        });
+
+        renderUpsells();
+        renderBasket();
+    </script>
+</body>
+
+</html>

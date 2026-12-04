@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Peaky Blinders | Official Merchandise</title>
+</head>
+
+<body class="font-courier-prime bg-white text-black antialiased selection:bg-brand-navy selection:text-white">
+
+    <div class="bg-brand-topbar text-white text-[11px] sm:text-xs font-roboto-condensed tracking-wider uppercase text-center py-2 px-4 flex items-center justify-center gap-1.5">
+        <i class="fa-solid fa-bullhorn text-[11px] text-white"></i>
+        <span>10% off with code <strong class="font-bold">TAKE10</strong>. Limited time. <span class="italic lowercase">Excludes sale items.</span></span>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-black text-white w-full">
+        <div class="max-w-[1140px] mx-auto px-4 h-[68px] md:h-[80px] flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+                <button id="mobile-menu-btn" class="lg:hidden text-white text-xl p-2 focus:outline-none cursor-pointer" aria-label="Toggle Navigation">
+                    <i id="menu-icon" class="fa-solid fa-bars"></i>
+                </button>
+                <a href="index.htm" class="block w-[150px] sm:w-[175px] md:w-[190px] shrink-0">
+                    <img src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
+                        alt="Peaky Blinders Official Merchandise" class="w-full h-auto">
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-4 xl:gap-5 font-roboto-condensed uppercase text-[15px] font-normal text-white whitespace-nowrap ml-2">
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Men</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Women</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">T-Shirts</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Sweatshirts &amp; Hoodies</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Oversized</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Accessories</a>
+                    <a href="men.htm" class="hover:text-neutral-300 transition-colors">Gift Guide</a>
+                </nav>
+            </div>
+
+            <div class="flex items-center gap-4 sm:gap-5 shrink-0">
+                <div class="cursor-pointer text-base sm:text-lg font-light text-white hover:text-neutral-300 transition-colors">
+                    <span>£</span>
+                </div>
+                <a href="search.htm" class="text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="favorites.htm" id="fav-link" class="relative text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Favourites">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="fav-count" class="hidden absolute -top-1.5 -right-2 bg-brand-topbar text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center font-sans">0</span>
+                </a>
+                <a href="basket.htm" id="bag-link" class="relative text-white hover:text-neutral-300 transition-colors text-base md:text-lg" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="bag-count" class="hidden absolute -top-1.5 -right-2 bg-brand-topbar text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center font-sans">0</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-neutral-950 border-t border-neutral-800 px-6 py-6 transition-all duration-300">
+            <div class="flex flex-col gap-3 font-roboto-condensed uppercase tracking-wider text-sm">
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Men</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Women</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">T-Shirts</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Sweatshirts &amp; Hoodies</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Oversized</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Accessories</a>
+                <a href="men.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Gift Guide</a>
+                <a href="favorites.htm" class="py-2.5 border-b border-neutral-800 hover:text-neutral-400">Favourites</a>
+                <div class="pt-3 flex items-center gap-2 text-neutral-400 text-xs">
+                    <span>Currency: £ (GBP)</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-[1140px] mx-auto px-4 pb-10">
+
+        <div class="hidden md:flex items-center gap-2 py-4 text-sm font-courier-prime font-bold">
+            <a href="index.htm" class="text-black hover:opacity-60 transition-opacity whitespace-nowrap">Peaky Blinders | Official Merchandise</a>
+            <i class="fa-solid fa-chevron-right text-[10px] text-neutral-400"></i>
+            <a id="breadcrumb-cat" href="men.htm" class="text-black hover:opacity-60 transition-opacity whitespace-nowrap">Peaky Blinders Mens Clothing</a>
+            <i class="fa-solid fa-chevron-right text-[10px] text-neutral-400"></i>
+            <span id="breadcrumb-name" class="text-black opacity-60 truncate">Product</span>
+        </div>
+
+        <section id="product-hero" class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 mt-1 mb-12">
+            <div class="md:col-span-7">
+                <div class="-mx-4 md:mx-0 aspect-square relative bg-white overflow-hidden">
+                    <img id="main-product-img" src="" alt="" class="w-full h-full object-cover">
+                    <button id="hero-fav-btn" type="button" aria-label="Save to favourites" aria-pressed="false" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.2)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                        <i class="fa-regular fa-heart text-base text-black"></i>
+                    </button>
+                    <button id="gallery-prev" type="button" aria-label="Previous image" class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.2)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                        <i class="fa-solid fa-chevron-left text-sm"></i>
+                    </button>
+                    <button id="gallery-next" type="button" aria-label="Next image" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.2)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-sm"></i>
+                    </button>
+                </div>
+
+                <div id="gallery-thumbs" class="hidden md:flex flex-wrap gap-2.5 mt-3"></div>
+            </div>
+
+            <div class="md:col-span-5">
+                <div class="flex justify-between items-start gap-4 mb-2">
+                    <h1 id="product-title" class="font-courier-prime font-bold text-[19px] leading-snug text-black"></h1>
+                    <div id="product-price" class="font-courier-prime font-bold text-[19px] leading-snug text-black shrink-0"></div>
+                </div>
+
+                <a href="#reviews-section" id="rating-summary-link" class="inline-flex items-center gap-2 mb-4 text-xs font-courier-prime text-neutral-700 hover:opacity-80">
+                    <span id="rating-stars" class="flex items-center gap-0.5 text-amber-400"></span>
+                    <span id="rating-count-label"></span>
+                </a>
+
+                <div id="colour-section" class="mb-4">
+                    <p class="font-courier-prime text-sm text-black mb-2">
+                        Colour: <strong id="selected-colour-name"></strong>
+                    </p>
+                    <div id="colour-swatches" class="flex flex-wrap gap-2.5"></div>
+                </div>
+
+                <div class="mb-4">
+                    <div class="flex justify-between items-center mb-2 font-courier-prime text-sm text-black">
+                        <span>Select size:</span>
+                        <button id="size-guide-btn" type="button" class="inline-flex items-center gap-1.5 hover:opacity-60 transition-opacity cursor-pointer">
+                            <i class="fa-solid fa-ruler-horizontal text-xs"></i>
+                            <span>Size guide</span>
+                        </button>
+                    </div>
+                    <div id="size-options" class="flex flex-wrap gap-2"></div>
+                    <p id="size-warning" class="hidden text-xs text-red-700 font-courier-prime mt-2">Please select a size</p>
+                </div>
+
+                <div class="flex gap-2.5 mb-5">
+                    <button id="add-to-bag-btn" type="button" class="flex-1 h-[48px] bg-brand-navy hover:bg-black text-white font-courier-prime font-bold text-base transition-colors cursor-pointer">
+                        Add to Bag
+                    </button>
+                    <button id="detail-fav-btn" type="button" aria-label="Save to favourites" aria-pressed="false" class="w-[48px] h-[48px] border border-black bg-white hover:bg-neutral-50 text-black flex items-center justify-center cursor-pointer transition-colors shrink-0">
+                        <i class="fa-regular fa-heart text-lg text-black"></i>
+                    </button>
+                </div>
+
+                <div class="space-y-2 mb-6 text-sm font-courier-prime text-black">
+                    <div class="flex items-center gap-2.5">
+                        <i class="fa-regular fa-thumbs-up text-base w-5 text-center"></i>
+                        <span>Easy Returns and Exchanges</span>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-truck-fast text-base w-5 text-center"></i>
+                        <span>Next Day Delivery Available</span>
+                    </div>
+                </div>
+
+                <p id="product-description" class="font-courier-prime text-sm leading-[1.65] text-black"></p>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="font-courier-prime font-bold text-lg text-black mb-4">Details</h2>
+            <p id="product-details-text" class="font-courier-prime text-sm leading-[1.65] text-black"></p>
+        </section>
+
+        <section id="reviews-section" class="mb-14">
+            <h2 id="reviews-heading" class="font-courier-prime font-bold text-lg text-black mb-2"></h2>
+            <p id="reviews-average-text" class="font-courier-prime text-sm text-black mb-6"></p>
+            <div id="reviews-list" class="space-y-6"></div>
+            <button id="submit-review-btn" type="button" class="mt-6 w-full sm:w-[300px] h-[48px] border border-black bg-white hover:bg-black hover:text-white font-courier-prime font-bold text-sm transition-colors cursor-pointer">
+                Submit Review
+            </button>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="font-courier-prime font-bold text-lg text-black mb-5">Other products you might like</h2>
+            <div id="related-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-white pt-14 pb-10 px-4 font-courier-prime">
+        <div class="max-w-[1140px] mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 text-sm">
+            <div class="lg:col-span-2">
+                <h5 class="font-bold text-base mb-4 text-white">Menu</h5>
+                <ul class="space-y-2 text-neutral-200">
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Men</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Women</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">T-Shirts</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Sweatshirts &amp; Hoodies</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Oversized</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Accessories</a></li>
+                    <li><a href="men.htm" class="hover:text-white transition-colors">Gift Guide</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h5 class="font-bold text-base mb-4 text-white">Help</h5>
+                <ul class="space-y-2 text-neutral-200">
+                    <li><a href="#" class="hover:text-white transition-colors">Help Centre</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">My Order</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Delivery</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Returns &amp; Exchanges</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Sizing</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Report Trademark Infringement</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Terms of Sale</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-4">
+                <h5 class="font-bold text-base mb-4 text-white">Pay With Confidence</h5>
+                <p class="text-neutral-200 leading-relaxed mb-4">
+                    Our products are made from sustainable materials and printed in a renewable energy powered factory.
+                </p>
+                <p class="text-xs text-neutral-300 leading-relaxed mb-4">
+                    Our cart is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Terms of Service</a> apply.
+                </p>
+                <div class="flex items-center gap-3 text-3xl text-white pt-1">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-amex"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4">
+                <h5 class="font-bold text-base mb-4 text-white">Currency</h5>
+                <div class="flex gap-3 text-lg text-neutral-300">
+                    <span class="text-white border-b border-white pb-0.5 cursor-pointer">£</span>
+                    <span class="hover:text-white cursor-pointer">$</span>
+                    <span class="hover:text-white cursor-pointer">€</span>
+                    <span class="hover:text-white cursor-pointer">$</span>
+                    <span class="hover:text-white cursor-pointer">$</span>
+                    <span class="hover:text-white cursor-pointer">¥</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="bg-[#474948] py-2.5 px-4 text-center">
+        <div class="flex justify-center items-center flex-wrap gap-8 text-xs sm:text-sm font-courier-prime text-white">
+            <a href="#" class="hover:underline transition-colors">Contact</a>
+            <a href="#" class="hover:underline transition-colors">Terms</a>
+            <a href="#" class="hover:underline transition-colors">Remill</a>
+            <a href="#" class="hover:underline transition-colors">Shipping</a>
+        </div>
+    </div>
+
+    <div id="size-guide-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-lg p-6 relative shadow-2xl font-courier-prime">
+            <button id="size-guide-close" type="button" class="absolute top-4 right-4 text-neutral-500 hover:text-black text-lg cursor-pointer" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-lg font-bold text-black mb-3">Size Guide</h3>
+            <p class="text-xs text-neutral-600 mb-4">All measurements are garment chest and length in inches (approximate).</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-neutral-300 font-bold">
+                            <th class="py-2 pr-4">Size</th>
+                            <th class="py-2 px-4">Chest (in)</th>
+                            <th class="py-2 pl-4">Length (in)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-neutral-200">
+                        <tr><td class="py-2 pr-4 font-bold">XS</td><td class="py-2 px-4">35 - 37</td><td class="py-2 pl-4">27</td></tr>
+                        <tr><td class="py-2 pr-4 font-bold">S</td><td class="py-2 px-4">38 - 40</td><td class="py-2 pl-4">28</td></tr>
+                        <tr><td class="py-2 pr-4 font-bold">M</td><td class="py-2 px-4">41 - 43</td><td class="py-2 pl-4">29</td></tr>
+                        <tr><td class="py-2 pr-4 font-bold">L</td><td class="py-2 px-4">44 - 46</td><td class="py-2 pl-4">30</td></tr>
+                        <tr><td class="py-2 pr-4 font-bold">XL</td><td class="py-2 px-4">47 - 49</td><td class="py-2 pl-4">31</td></tr>
+                        <tr><td class="py-2 pr-4 font-bold">2XL</td><td class="py-2 px-4">50 - 52</td><td class="py-2 pl-4">32</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="review-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md p-6 relative shadow-2xl font-courier-prime">
+            <button id="review-modal-close" type="button" class="absolute top-4 right-4 text-neutral-500 hover:text-black text-lg cursor-pointer" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-lg font-bold text-black mb-4">Write a Review</h3>
+            <form id="review-form" class="space-y-3 text-sm">
+                <div>
+                    <label for="rev-author" class="block text-xs font-bold mb-1">Your Name</label>
+                    <input id="rev-author" type="text" required class="w-full border border-neutral-300 px-3 py-2 text-sm focus:outline-none focus:border-black">
+                </div>
+                <div>
+                    <label for="rev-rating" class="block text-xs font-bold mb-1">Rating</label>
+                    <select id="rev-rating" class="w-full border border-neutral-300 px-3 py-2 text-sm focus:outline-none focus:border-black">
+                        <option value="5">5 Stars</option>
+                        <option value="4">4 Stars</option>
+                        <option value="3">3 Stars</option>
+                        <option value="2">2 Stars</option>
+                        <option value="1">1 Star</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="rev-text" class="block text-xs font-bold mb-1">Review</label>
+                    <textarea id="rev-text" rows="3" required class="w-full border border-neutral-300 px-3 py-2 text-sm focus:outline-none focus:border-black"></textarea>
+                </div>
+                <button type="submit" class="w-full h-[44px] bg-brand-navy hover:bg-black text-white font-bold text-sm cursor-pointer transition-colors">
+                    Post Review
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div id="bag-toast" class="hidden fixed bottom-6 right-6 z-50 bg-black text-white px-5 py-3 text-xs font-courier-prime shadow-lg border border-neutral-700"></div>
+
+    <script src="./src/favorites-store.js"></script>
+    <script src="./src/basket-store.js"></script>
+    <script src="./src/products.js"></script>
+    <script src="./src/product-details.js"></script>
+    <script>
+        const API_URL = 'https://ocaq.dev/api/v1/mock/peaky-data-products';
+        const SIZE_LABEL_MAP = {
+            XXL: '2XL',
+            XXXL: '3XL',
+            XXXXL: '4XL',
+            XXXXXL: '5XL'
+        };
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        let allProducts = [];
+        let activeProduct = null;
+        let activeDetail = null;
+        let selectedVariantIdx = 0;
+        let selectedSizeIdx = -1;
+        let galleryItems = [];
+        let currentSlide = 0;
+        let bagCount = 0;
+
+        const mainImg = document.getElementById('main-product-img');
+        const prevBtn = document.getElementById('gallery-prev');
+        const nextBtn = document.getElementById('gallery-next');
+        const thumbsEl = document.getElementById('gallery-thumbs');
+        const titleEl = document.getElementById('product-title');
+        const priceEl = document.getElementById('product-price');
+        const starsEl = document.getElementById('rating-stars');
+        const ratingCountEl = document.getElementById('rating-count-label');
+        const colourSection = document.getElementById('colour-section');
+        const selectedColourNameEl = document.getElementById('selected-colour-name');
+        const colourSwatchesEl = document.getElementById('colour-swatches');
+        const sizeOptionsEl = document.getElementById('size-options');
+        const sizeWarningEl = document.getElementById('size-warning');
+        const descEl = document.getElementById('product-description');
+        const detailsTextEl = document.getElementById('product-details-text');
+        const reviewsHeadingEl = document.getElementById('reviews-heading');
+        const reviewsAvgEl = document.getElementById('reviews-average-text');
+        const reviewsListEl = document.getElementById('reviews-list');
+        const relatedGridEl = document.getElementById('related-grid');
+        const bagCountEl = document.getElementById('bag-count');
+        const bagToastEl = document.getElementById('bag-toast');
+
+        function displaySizeLabel(raw) {
+            return SIZE_LABEL_MAP[raw] || raw;
+        }
+
+        function formatPriceHtml(product, vIdx = 0, sIdx = 0) {
+            const safeSIdx = sIdx >= 0 ? sIdx : 0;
+            const sizeObj = product.variants?.[vIdx]?.sizes?.[safeSIdx] || product.variants?.[0]?.sizes?.[0];
+            const regularPrice = sizeObj?.price ?? product.price;
+            const salePrice = sizeObj?.salePrice;
+            if (salePrice !== undefined && salePrice !== null && salePrice < regularPrice) {
+                return `<span class="line-through text-neutral-500 font-normal">£${regularPrice}</span><span class="ml-1.5 text-black">£${salePrice}</span>`;
+            }
+            return `£${regularPrice}`;
+        }
+
+        function showToast(msg) {
+            bagToastEl.textContent = msg;
+            bagToastEl.classList.remove('hidden');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => bagToastEl.classList.add('hidden'), 2800);
+        }
+
+        function buildGallery(product, detail, preferredColor) {
+            const items = [];
+            const seenUrls = new Set();
+
+            function addItem(url, thumb, color) {
+                if (!url) return;
+                const cleanKey = url.split('?')[0];
+                if (seenUrls.has(cleanKey)) return;
+                seenUrls.add(cleanKey);
+                items.push({ url, thumb: thumb || url, color: color || '' });
+            }
+
+            if (detail?.lifestyle?.length) {
+                detail.lifestyle.forEach(img => addItem(img.url, img.thumb, img.color));
+            }
+
+            const colorImages = detail?.colorImages || {};
+            const colorKeys = Object.keys(colorImages);
+            if (colorKeys.length) {
+                colorKeys.forEach(col => {
+                    const ci = colorImages[col];
+                    addItem(ci.front, ci.frontThumb, col);
+                    addItem(ci.back, ci.backThumb, col);
+                    (ci.additional || []).forEach(ai => addItem(ai.url, ai.thumb, col));
+                });
+            }
+
+            addItem(product.image, product.image, product.variants?.[0]?.color || '');
+            galleryItems = items;
+
+            let initialSlide = 0;
+            if (preferredColor) {
+                const targetLower = preferredColor.toLowerCase();
+                const matchIdx = galleryItems.findIndex(item => item.color && item.color.toLowerCase() === targetLower);
+                if (matchIdx !== -1) {
+                    initialSlide = matchIdx;
+                } else {
+                    const ci = colorImages[preferredColor] || Object.entries(colorImages).find(([k]) => k.toLowerCase() === targetLower)?.[1];
+                    if (ci?.front) {
+                        const cleanFront = ci.front.split('?')[0];
+                        const flatIdx = galleryItems.findIndex(item => item.url.split('?')[0] === cleanFront);
+                        if (flatIdx !== -1) initialSlide = flatIdx;
+                    }
+                }
+            }
+            currentSlide = initialSlide;
+        }
+
+        function renderGallery() {
+            const current = galleryItems[currentSlide] || { url: activeProduct.image };
+            mainImg.src = current.url;
+            mainImg.alt = activeProduct.name;
+
+            if (galleryItems.length > 1) {
+                prevBtn.classList.remove('hidden');
+                nextBtn.classList.remove('hidden');
+                thumbsEl.innerHTML = '';
+                galleryItems.forEach((item, idx) => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'w-[58px] h-[58px] overflow-hidden cursor-pointer border transition-all';
+                    if (idx === currentSlide) {
+                        btn.classList.add('border-black', 'border-2');
+                    } else {
+                        btn.classList.add('border-neutral-200', 'hover:border-neutral-500');
+                    }
+                    const tImg = document.createElement('img');
+                    tImg.src = item.thumb;
+                    tImg.alt = activeProduct.name;
+                    tImg.className = 'w-full h-full object-cover';
+                    btn.appendChild(tImg);
+                    btn.addEventListener('click', () => {
+                        currentSlide = idx;
+                        renderGallery();
+                    });
+                    thumbsEl.appendChild(btn);
+                });
+            } else {
+                prevBtn.classList.add('hidden');
+                nextBtn.classList.add('hidden');
+                thumbsEl.innerHTML = '';
+            }
+        }
+
+        prevBtn.addEventListener('click', () => {
+            if (galleryItems.length < 2) return;
+            currentSlide = (currentSlide - 1 + galleryItems.length) % galleryItems.length;
+            renderGallery();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (galleryItems.length < 2) return;
+            currentSlide = (currentSlide + 1) % galleryItems.length;
+            renderGallery();
+        });
+
+        function renderStarsHtml(rating) {
+            let html = '';
+            const full = Math.round(rating);
+            for (let i = 1; i <= 5; i++) {
+                if (i <= full) {
+                    html += '<i class="fa-solid fa-star text-amber-400 text-xs"></i>';
+                } else {
+                    html += '<i class="fa-regular fa-star text-amber-400 text-xs"></i>';
+                }
+            }
+            return html;
+        }
+
+        function renderSizes() {
+            const variant = activeProduct.variants?.[selectedVariantIdx] || activeProduct.variants?.[0];
+            const sizes = variant?.sizes || [];
+            if (sizes.length === 1) {
+                selectedSizeIdx = 0;
+            } else if (selectedSizeIdx === -1 || selectedSizeIdx >= sizes.length) {
+                const defaultMIdx = sizes.findIndex(s => String(s.size).toUpperCase() === 'M');
+                selectedSizeIdx = defaultMIdx !== -1 ? defaultMIdx : (sizes.length > 0 ? 0 : -1);
+            }
+
+            sizeOptionsEl.innerHTML = '';
+            sizes.forEach((s, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = displaySizeLabel(s.size);
+                btn.className = 'min-w-[60px] px-2.5 h-[32px] border border-black rounded-[2px] text-sm font-courier-prime flex items-center justify-center cursor-pointer transition-colors';
+                if (idx === selectedSizeIdx) {
+                    btn.classList.add('bg-black', 'text-white');
+                } else {
+                    btn.classList.add('bg-white', 'text-black', 'hover:bg-neutral-100');
+                }
+                btn.addEventListener('click', () => {
+                    selectedSizeIdx = idx;
+                    sizeWarningEl.classList.add('hidden');
+                    priceEl.innerHTML = formatPriceHtml(activeProduct, selectedVariantIdx, selectedSizeIdx);
+                    renderSizes();
+                });
+                sizeOptionsEl.appendChild(btn);
+            });
+            priceEl.innerHTML = formatPriceHtml(activeProduct, selectedVariantIdx, selectedSizeIdx);
+        }
+
+        function renderColours() {
+            const variants = activeProduct.variants || [];
+            if (variants.length === 0) {
+                colourSection.classList.add('hidden');
+                return;
+            }
+            colourSection.classList.remove('hidden');
+            const activeVar = variants[selectedVariantIdx] || variants[0];
+            selectedColourNameEl.textContent = activeVar.color;
+
+            colourSwatchesEl.innerHTML = '';
+            variants.forEach((v, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.title = v.color;
+                btn.className = 'w-[54px] h-[34px] border border-neutral-300 cursor-pointer';
+                if (idx === selectedVariantIdx) {
+                    btn.classList.add('ring-2', 'ring-black', 'ring-offset-2', 'rounded-[2px]');
+                }
+                btn.style.backgroundColor = v.colorHex;
+                btn.addEventListener('click', () => {
+                    selectedVariantIdx = idx;
+                    renderColours();
+                    renderSizes();
+                    const colorLower = v.color.toLowerCase();
+                    const colorImages = activeDetail?.colorImages || {};
+                    const ci = colorImages[v.color] || Object.entries(colorImages).find(([k]) => k.toLowerCase() === colorLower)?.[1];
+                    const matchIdx = ci?.front
+                        ? galleryItems.findIndex(item => item.url.split('?')[0] === ci.front.split('?')[0])
+                        : galleryItems.findIndex(item => item.color && item.color.toLowerCase() === colorLower);
+                    if (matchIdx !== -1) {
+                        currentSlide = matchIdx;
+                        renderGallery();
+                    }
+                    const nextUrl = `product.htm?id=${encodeURIComponent(activeProduct.id)}&colour=${encodeURIComponent(v.color)}`;
+                    try {
+                        history.replaceState(null, '', nextUrl);
+                    } catch (e) {}
+                });
+                colourSwatchesEl.appendChild(btn);
+            });
+        }
+
+        function renderReviews() {
+            const rev = activeDetail?.reviews || { rating: 0, count: 0, items: [] };
+            reviewsHeadingEl.textContent = `${activeProduct.name} Reviews`;
+
+            if (rev.count > 0) {
+                starsEl.innerHTML = renderStarsHtml(rev.rating);
+                ratingCountEl.textContent = `${rev.count} ${rev.count === 1 ? 'Review' : 'Reviews'}`;
+                reviewsAvgEl.textContent = `Recent customer reviews gave our ${activeProduct.name} ${rev.rating}/5 on average.`;
+            } else {
+                starsEl.innerHTML = renderStarsHtml(5);
+                ratingCountEl.textContent = '0 Reviews';
+                reviewsAvgEl.textContent = `Be the first to review ${activeProduct.name}.`;
+            }
+
+            reviewsListEl.innerHTML = '';
+            (rev.items || []).forEach(item => {
+                const wrap = document.createElement('div');
+                wrap.className = 'text-sm font-courier-prime';
+
+                const header = document.createElement('div');
+                header.className = 'flex items-start gap-3 mb-2';
+
+                const avatar = document.createElement('div');
+                avatar.className = 'w-11 h-11 rounded-full border border-neutral-300 flex items-center justify-center text-neutral-600 shrink-0 text-sm font-bold';
+                avatar.textContent = (item.author || 'C').slice(0, 2).toUpperCase();
+
+                const meta = document.createElement('div');
+                const authorEl = document.createElement('p');
+                authorEl.className = 'font-bold text-black';
+                authorEl.textContent = item.author;
+                const dateEl = document.createElement('p');
+                dateEl.className = 'text-xs text-neutral-500';
+                dateEl.textContent = item.date;
+                const starsWrap = document.createElement('div');
+                starsWrap.className = 'flex items-center gap-0.5 mt-0.5';
+                starsWrap.innerHTML = renderStarsHtml(item.rating);
+                meta.appendChild(authorEl);
+                meta.appendChild(dateEl);
+                meta.appendChild(starsWrap);
+
+                header.appendChild(avatar);
+                header.appendChild(meta);
+                wrap.appendChild(header);
+
+                const body = document.createElement('p');
+                body.className = 'text-black mb-4';
+                body.textContent = item.text;
+                wrap.appendChild(body);
+
+                if (item.reply && item.reply.text) {
+                    const replyBox = document.createElement('div');
+                    replyBox.className = 'pl-6 sm:pl-10 space-y-2';
+                    const replyHeader = document.createElement('div');
+                    replyHeader.className = 'flex items-center gap-3';
+                    replyHeader.innerHTML = '<div class="w-11 h-11 rounded-full bg-black text-white flex items-center justify-center text-[9px] font-bold tracking-tighter shrink-0">PEAKY</div><div><p class="font-bold text-black">Peaky Blinders</p><p class="text-xs text-neutral-500">Peaky Blinders team</p></div>';
+                    const replyText = document.createElement('p');
+                    replyText.className = 'text-black';
+                    replyText.textContent = item.reply.text;
+                    replyBox.appendChild(replyHeader);
+                    replyBox.appendChild(replyText);
+                    wrap.appendChild(replyBox);
+                }
+
+                reviewsListEl.appendChild(wrap);
+            });
+        }
+
+        function renderRelatedProducts() {
+            const others = allProducts.filter(p => p.id !== activeProduct.id && p.category !== 'Accessories');
+            const sameCat = others.filter(p => p.category === activeProduct.category);
+            const diffCat = others.filter(p => p.category !== activeProduct.category);
+            const candidates = [...sameCat, ...diffCat].slice(0, 8);
+
+            relatedGridEl.innerHTML = '';
+            candidates.forEach(p => {
+                const defaultColor = p.variants?.[0]?.color || '';
+                const href = `product.htm?id=${encodeURIComponent(p.id)}${defaultColor ? '&colour=' + encodeURIComponent(defaultColor) : ''}`;
+
+                const card = document.createElement('div');
+                card.className = 'flex flex-col';
+
+                const mediaWrap = document.createElement('div');
+                mediaWrap.className = 'aspect-square relative bg-white overflow-hidden';
+
+                const link = document.createElement('a');
+                link.href = href;
+                link.className = 'block w-full h-full';
+
+                const relDetail = (window.PEAKY_PRODUCT_DETAILS || {})[p.id];
+                const relImgSrc = relDetail?.lifestyle?.[0]?.url || p.image;
+
+                const img = document.createElement('img');
+                img.src = relImgSrc;
+                img.alt = p.name;
+                img.loading = 'lazy';
+                img.className = 'w-full h-full object-cover';
+                link.appendChild(img);
+
+                const plusBtn = document.createElement('button');
+                plusBtn.type = 'button';
+                plusBtn.ariaLabel = `Add ${p.name} to bag`;
+                plusBtn.className = 'absolute bottom-3 right-3 w-10 h-10 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.15)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors';
+                plusBtn.innerHTML = '<i class="fa-solid fa-plus text-sm font-light"></i>';
+                plusBtn.addEventListener('click', e => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    const firstVar = p.variants?.[0];
+                    const varSizes = firstVar?.sizes || [];
+                    const mIdx = varSizes.findIndex(s => String(s.size).toUpperCase() === 'M');
+                    const chosenSize = varSizes[mIdx !== -1 ? mIdx : 0];
+                    const regularPrice = Number(chosenSize?.price ?? p.price ?? 0);
+                    const salePrice = chosenSize?.salePrice;
+                    const hasSale = salePrice !== undefined && salePrice !== null && Number(salePrice) < regularPrice;
+                    const effectivePrice = hasSale ? Number(salePrice) : regularPrice;
+                    if (window.PeakyBasket) {
+                        window.PeakyBasket.addItem({
+                            id: p.id,
+                            name: p.name,
+                            image: p.image,
+                            color: firstVar?.color || '',
+                            size: chosenSize?.size || '',
+                            price: effectivePrice,
+                            regularPrice,
+                            onSale: hasSale,
+                            qty: 1
+                        });
+                    }
+                    window.location.href = 'basket.htm';
+                });
+
+                const relFirstVar = p.variants?.[0];
+                const relFirstSize = relFirstVar?.sizes?.[0];
+                const relRegPrice = Number(relFirstSize?.price ?? p.price ?? 0);
+                const relSaleRaw = relFirstSize?.salePrice;
+                const relHasSale = relSaleRaw !== undefined && relSaleRaw !== null && Number(relSaleRaw) < relRegPrice;
+                const relEffPrice = relHasSale ? Number(relSaleRaw) : relRegPrice;
+
+                const favBtn = document.createElement('button');
+                favBtn.type = 'button';
+                favBtn.setAttribute('data-fav-toggle', '');
+                favBtn.setAttribute('data-fav-id', p.id);
+                favBtn.setAttribute('data-fav-name', p.name);
+                favBtn.setAttribute('data-fav-image', p.image);
+                favBtn.setAttribute('data-fav-color', defaultColor);
+                favBtn.setAttribute('data-fav-price', String(relEffPrice));
+                favBtn.setAttribute('data-fav-regular-price', String(relRegPrice));
+                favBtn.setAttribute('data-fav-on-sale', relHasSale ? 'true' : 'false');
+                favBtn.ariaLabel = `Save ${p.name} to favourites`;
+                const relIsFaved = window.PeakyFavorites ? window.PeakyFavorites.hasItem(p.id) : false;
+                favBtn.setAttribute('aria-pressed', relIsFaved ? 'true' : 'false');
+                favBtn.className = 'absolute top-3 right-3 w-9 h-9 rounded-full bg-white text-black shadow-[0_1px_4px_rgba(0,0,0,0.15)] flex items-center justify-center cursor-pointer hover:bg-neutral-50 transition-colors';
+                favBtn.innerHTML = relIsFaved
+                    ? '<i class="fa-solid fa-heart text-sm text-brand-topbar"></i>'
+                    : '<i class="fa-regular fa-heart text-sm text-black"></i>';
+
+                mediaWrap.appendChild(link);
+                mediaWrap.appendChild(favBtn);
+                mediaWrap.appendChild(plusBtn);
+
+                const info = document.createElement('div');
+                info.className = 'text-left py-1';
+
+                const titleLink = document.createElement('a');
+                titleLink.href = href;
+                titleLink.className = 'font-courier-prime font-bold text-base leading-[24px] text-black hover:opacity-70 transition-opacity block';
+                titleLink.textContent = p.name;
+
+                const priceP = document.createElement('p');
+                priceP.className = 'font-courier-prime font-light text-base leading-[24px] text-black';
+                priceP.innerHTML = formatPriceHtml(p, 0, 0);
+
+                info.appendChild(titleLink);
+                info.appendChild(priceP);
+
+                card.appendChild(mediaWrap);
+                card.appendChild(info);
+                relatedGridEl.appendChild(card);
+            });
+        }
+
+        function renderProductPage(product, detail, initialColour) {
+            activeProduct = product;
+            activeDetail = detail || {
+                description: `Check out this ${product.name}. Crafted for fans of Peaky Blinders with signature authentic heritage styling.`,
+                specifications: '100% certified organic cotton. Wash cool, hang dry. Sustainable and animal-friendly manufacturing.',
+                lifestyle: [],
+                colorImages: {},
+                reviews: { rating: 0, count: 0, items: [] }
+            };
+
+            document.title = `${product.name} | Peaky Blinders`;
+            document.getElementById('breadcrumb-name').textContent = product.name;
+            const catMap = {
+                'T-shirts': 'Peaky Blinders T-Shirts',
+                'Hoodies & Sweatshirts': 'Peaky Blinders Sweatshirts & Hoodies',
+                'Accessories': 'Peaky Blinders Accessories'
+            };
+            document.getElementById('breadcrumb-cat').textContent = catMap[product.category] || 'Peaky Blinders Mens Clothing';
+
+            selectedVariantIdx = 0;
+            if (initialColour && product.variants?.length) {
+                const idx = product.variants.findIndex(v => v.color.toLowerCase() === initialColour.toLowerCase());
+                if (idx !== -1) selectedVariantIdx = idx;
+            }
+            const activeColorName = product.variants?.[selectedVariantIdx]?.color || '';
+
+            titleEl.textContent = product.name;
+            descEl.textContent = activeDetail.description;
+
+            const colorsText = (product.variants || []).map(v => v.color.toLowerCase());
+            const availableSuffix = colorsText.length > 1
+                ? ` Available in ${colorsText.slice(0, -1).join(', ')}, and ${colorsText[colorsText.length - 1]}.`
+                : (colorsText.length === 1 ? ` Available in ${colorsText[0]}.` : '');
+            detailsTextEl.textContent = `${activeDetail.specifications}${availableSuffix}`;
+
+            buildGallery(product, activeDetail, activeColorName);
+            renderGallery();
+            renderColours();
+            renderSizes();
+            renderReviews();
+            renderRelatedProducts();
+            syncDetailFavButtons();
+        }
+
+        const heroFavBtn = document.getElementById('hero-fav-btn');
+        const detailFavBtn = document.getElementById('detail-fav-btn');
+
+        function syncDetailFavButtons() {
+            if (!activeProduct || !window.PeakyFavorites) return;
+            const active = window.PeakyFavorites.hasItem(activeProduct.id);
+            [heroFavBtn, detailFavBtn].forEach(btn => {
+                if (btn) window.PeakyFavorites.applyHeartVisual(btn, active);
+            });
+        }
+
+        function handleDetailFavToggle() {
+            if (!activeProduct || !window.PeakyFavorites) return;
+            const variant = activeProduct.variants?.[selectedVariantIdx] || activeProduct.variants?.[0];
+            const sizes = variant?.sizes || [];
+            const safeIdx = selectedSizeIdx >= 0 ? selectedSizeIdx : 0;
+            const sizeObj = sizes[safeIdx] || sizes[0];
+            const colorName = variant?.color || '';
+            const regularPrice = Number(sizeObj?.price ?? activeProduct.price ?? 0);
+            const salePrice = sizeObj?.salePrice;
+            const hasSale = salePrice !== undefined && salePrice !== null && Number(salePrice) < regularPrice;
+            const effectivePrice = hasSale ? Number(salePrice) : regularPrice;
+            const colorImages = activeDetail?.colorImages || {};
+            const ci = colorImages[colorName] || Object.entries(colorImages).find(([k]) => k.toLowerCase() === colorName.toLowerCase())?.[1];
+            const itemImage = ci?.front || ci?.frontThumb || activeProduct.image;
+            const res = window.PeakyFavorites.toggleItem({
+                id: activeProduct.id,
+                name: activeProduct.name,
+                image: itemImage,
+                color: colorName,
+                price: effectivePrice,
+                regularPrice,
+                onSale: hasSale
+            });
+            showToast(res.added ? `Added ${activeProduct.name} to favourites` : `Removed ${activeProduct.name} from favourites`);
+        }
+
+        if (heroFavBtn) heroFavBtn.addEventListener('click', handleDetailFavToggle);
+        if (detailFavBtn) detailFavBtn.addEventListener('click', handleDetailFavToggle);
+        window.addEventListener('peaky:favorites-changed', syncDetailFavButtons);
+
+        document.getElementById('add-to-bag-btn').addEventListener('click', () => {
+            const variant = activeProduct?.variants?.[selectedVariantIdx] || activeProduct?.variants?.[0];
+            const sizes = variant?.sizes || [];
+            if (sizes.length > 1 && selectedSizeIdx === -1) {
+                sizeWarningEl.classList.remove('hidden');
+                return;
+            }
+            const safeSizeIdx = selectedSizeIdx >= 0 ? selectedSizeIdx : 0;
+            const sizeObj = sizes[safeSizeIdx] || sizes[0];
+            const colorName = variant?.color || '';
+            const rawSize = sizeObj?.size || '';
+            const regularPrice = Number(sizeObj?.price ?? activeProduct.price ?? 0);
+            const salePrice = sizeObj?.salePrice;
+            const hasSale = salePrice !== undefined && salePrice !== null && Number(salePrice) < regularPrice;
+            const effectivePrice = hasSale ? Number(salePrice) : regularPrice;
+            const colorImages = activeDetail?.colorImages || {};
+            const ci = colorImages[colorName] || Object.entries(colorImages).find(([k]) => k.toLowerCase() === colorName.toLowerCase())?.[1];
+            const itemImage = ci?.front || ci?.frontThumb || activeProduct.image;
+
+            if (window.PeakyBasket) {
+                window.PeakyBasket.addItem({
+                    id: activeProduct.id,
+                    name: activeProduct.name,
+                    image: itemImage,
+                    color: colorName,
+                    size: rawSize,
+                    price: effectivePrice,
+                    regularPrice,
+                    onSale: hasSale,
+                    qty: 1
+                });
+            }
+            window.location.href = 'basket.htm';
+        });
+
+        const sizeGuideModal = document.getElementById('size-guide-modal');
+        document.getElementById('size-guide-btn').addEventListener('click', () => sizeGuideModal.classList.remove('hidden'));
+        document.getElementById('size-guide-close').addEventListener('click', () => sizeGuideModal.classList.add('hidden'));
+        sizeGuideModal.addEventListener('click', e => {
+            if (e.target === sizeGuideModal) sizeGuideModal.classList.add('hidden');
+        });
+
+        const reviewModal = document.getElementById('review-modal');
+        document.getElementById('submit-review-btn').addEventListener('click', () => reviewModal.classList.remove('hidden'));
+        document.getElementById('review-modal-close').addEventListener('click', () => reviewModal.classList.add('hidden'));
+        reviewModal.addEventListener('click', e => {
+            if (e.target === reviewModal) reviewModal.classList.add('hidden');
+        });
+
+        document.getElementById('review-form').addEventListener('submit', e => {
+            e.preventDefault();
+            const author = document.getElementById('rev-author').value.trim();
+            const rating = Number(document.getElementById('rev-rating').value);
+            const text = document.getElementById('rev-text').value.trim();
+            if (!author || !text) return;
+
+            if (!activeDetail.reviews) activeDetail.reviews = { rating: 0, count: 0, items: [] };
+            activeDetail.reviews.items.unshift({
+                author,
+                date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+                rating,
+                text,
+                reply: null
+            });
+            activeDetail.reviews.count += 1;
+            const totalScore = activeDetail.reviews.items.reduce((acc, r) => acc + r.rating, 0);
+            activeDetail.reviews.rating = Number((totalScore / activeDetail.reviews.items.length).toFixed(1));
+            renderReviews();
+            e.target.reset();
+            reviewModal.classList.add('hidden');
+            showToast('Thank you! Your review has been posted.');
+        });
+
+        async function init() {
+            const params = new URLSearchParams(window.location.search);
+            const targetId = params.get('id') || 'the-eden-club-t-shirt';
+            const targetColour = params.get('colour') || 'Black';
+
+            try {
+                const res = await fetch(API_URL);
+                if (!res.ok) throw new Error('Network error');
+                const data = await res.json();
+                allProducts = data.products || [];
+            } catch (e) {
+                allProducts = Array.isArray(window.PEAKY_PRODUCTS) ? window.PEAKY_PRODUCTS : [];
+            }
+
+            const product = allProducts.find(p => p.id === targetId) || allProducts[0];
+            const detail = (window.PEAKY_PRODUCT_DETAILS || {})[product.id];
+            if (product) {
+                renderProductPage(product, detail, targetColour);
+            }
+        }
+
+        init();
+    </script>
+</body>
+
+</html>
